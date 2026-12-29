@@ -2,11 +2,11 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>洪涛瓷砖超市 · 现场深度拆解与 IP 资产图谱</title>
-  <meta name="description" content="大小王课程现场 23 分钟真实录音拆解：霸州卖砖 20 年东北大哥的全息标签、四大内容矩阵、16 条可开拍爆款选题、原声金句与 7 天落地排期。" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>洪涛瓷砖超市 · 现场深度拆解与 IP 资产图谱（B 档完整升级版）</title>
+  <meta name="description" content="大小王课程现场 23 分钟真实录音拆解：声波时空轴、全息标签、四大内容矩阵、16 条带 iPhone 实景预览的爆款选题、Apple Music 歌词式金句剧场、3D 翻牌缺点炼金术与 30 秒苹果风 IP 名片生成器。" />
   <meta property="og:title" content="洪涛瓷砖超市 · 现场深度拆解与 IP 资产图谱" />
-  <meta property="og:description" content="把 23 分钟的真实聊天，炼成一整年的爆款 IP 资产｜全息标签 · 内容矩阵 · 16 条爆款选题 · 原声金句 · 7 天落地" />
+  <meta property="og:description" content="把 23 分钟的真实聊天，炼成一整年的爆款 IP 资产｜声波时空轴 · 16 条 iPhone 实景脚本 · 黑幕金句剧场 · 3D 翻牌 · 生成你的苹果风 IP 名片" />
   <meta property="og:type" content="website" />
   <style>
     :root {
@@ -14,52 +14,49 @@
       --bg-surface: #ffffff;
       --bg-surface-subtle: #fafafc;
       --bg-dark: #1d1d1f;
-      --bg-dark-card: #272729;
+      --bg-obsidian: #000000;
+      --bg-dark-card: #161618;
+      --bg-dark-elevated: #232326;
       --ink-primary: #1d1d1f;
       --ink-secondary: #515154;
       --ink-tertiary: #6e6e73;
       --ink-on-dark: #f5f5f7;
-      --ink-on-dark-muted: #a1a1a6;
+      --ink-on-dark-muted: #98989d;
       --accent: #0071e3;
       --accent-hover: #0077ed;
-      --accent-soft: rgba(0, 113, 227, 0.08);
-      --accent-border: rgba(0, 113, 227, 0.2);
+      --accent-glow: #4da6ff;
+      --accent-soft: rgba(0, 113, 227, 0.085);
+      --accent-border: rgba(0, 113, 227, 0.24);
       --warm: #b65400;
-      --warm-soft: rgba(182, 84, 0, 0.08);
+      --warm-soft: rgba(182, 84, 0, 0.09);
       --emerald: #1c7c54;
-      --emerald-soft: rgba(28, 124, 84, 0.09);
+      --emerald-soft: rgba(28, 124, 84, 0.1);
       --rose: #bf2b42;
-      --rose-soft: rgba(191, 43, 66, 0.08);
-      --border-hairline: rgba(0, 0, 0, 0.07);
-      --border-strong: rgba(0, 0, 0, 0.13);
+      --rose-soft: rgba(191, 43, 66, 0.09);
+      --rec-red: #ff3b30;
+      --border-hairline: rgba(0, 0, 0, 0.075);
+      --border-strong: rgba(0, 0, 0, 0.14);
+      --border-dark: rgba(255, 255, 255, 0.1);
       --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.04);
-      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.06);
-      --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.09);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.07);
+      --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.12);
       --radius-sm: 12px;
       --radius-md: 20px;
       --radius-lg: 28px;
       --radius-pill: 999px;
       --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.38, 0.64, 1);
       --container: 1120px;
       --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace;
     }
 
     /* 大屏投屏演示模式 */
-    body.stage-mode {
-      font-size: 18px;
-    }
-    body.stage-mode .container {
-      max-width: 1280px;
-    }
-    body.stage-mode .hero-title {
-      font-size: clamp(2.8rem, 5.4vw, 4.4rem);
-    }
-    body.stage-mode .section-title {
-      font-size: clamp(2rem, 3.6vw, 3rem);
-    }
-    body.stage-mode .quote-text {
-      font-size: 1.38rem;
-    }
+    body.stage-mode { font-size: 18px; }
+    body.stage-mode .container { max-width: 1280px; }
+    body.stage-mode .hero-title { font-size: clamp(2.8rem, 5.4vw, 4.4rem); }
+    body.stage-mode .section-title { font-size: clamp(2.1rem, 3.6vw, 3.1rem); }
+    body.stage-mode .lyric-line.active .lyric-text { font-size: clamp(1.9rem, 3.4vw, 2.85rem); }
 
     *, *::before, *::after {
       box-sizing: border-box;
@@ -86,43 +83,32 @@
     }
 
     ::selection {
-      background: rgba(0, 113, 227, 0.18);
+      background: rgba(0, 113, 227, 0.2);
       color: var(--ink-primary);
     }
 
-    ::-webkit-scrollbar {
-      width: 9px;
-      height: 9px;
-    }
-    ::-webkit-scrollbar-track {
-      background: var(--bg-page);
-    }
+    ::-webkit-scrollbar { width: 9px; height: 9px; }
+    ::-webkit-scrollbar-track { background: var(--bg-page); }
     ::-webkit-scrollbar-thumb {
       background: rgba(29, 29, 31, 0.2);
       border-radius: 999px;
       border: 2px solid var(--bg-page);
     }
-    ::-webkit-scrollbar-thumb:hover {
-      background: rgba(29, 29, 31, 0.36);
-    }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(29, 29, 31, 0.36); }
 
-    :focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-    }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .tabular { font-variant-numeric: tabular-nums; }
 
-    .tabular {
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* 顶部苹果毛玻璃导航 */
+    /* ======================================================
+       顶部苹果毛玻璃导航栏
+       ====================================================== */
     .top-nav {
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: rgba(245, 245, 247, 0.78);
-      backdrop-filter: saturate(180%) blur(20px);
-      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      z-index: 120;
+      background: rgba(245, 245, 247, 0.8);
+      backdrop-filter: saturate(180%) blur(22px);
+      -webkit-backdrop-filter: saturate(180%) blur(22px);
       border-bottom: 1px solid var(--border-hairline);
     }
 
@@ -134,43 +120,45 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
 
     .brand-mark {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       font-weight: 600;
-      font-size: 15px;
+      font-size: 14.5px;
       letter-spacing: -0.01em;
       color: var(--ink-primary);
       text-decoration: none;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .brand-dot {
-      width: 10px;
-      height: 10px;
+      width: 9px;
+      height: 9px;
       border-radius: 50%;
       background: var(--ink-primary);
+      box-shadow: 0 0 0 3px rgba(29, 29, 31, 0.09);
       flex-shrink: 0;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
       overflow-x: auto;
       scrollbar-width: none;
     }
     .nav-links::-webkit-scrollbar { display: none; }
 
     .nav-links a {
-      font-size: 13px;
+      font-size: 12.8px;
       color: var(--ink-secondary);
       text-decoration: none;
-      padding: 6px 11px;
+      padding: 6px 10px;
       border-radius: var(--radius-pill);
       transition: color 0.2s ease, background-color 0.2s ease;
       white-space: nowrap;
@@ -178,7 +166,8 @@
     .nav-links a:hover,
     .nav-links a.active {
       color: var(--ink-primary);
-      background: rgba(0, 0, 0, 0.055);
+      background: rgba(0, 0, 0, 0.06);
+      font-weight: 500;
     }
 
     .nav-actions {
@@ -191,6 +180,7 @@
     .btn-pill {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
       border: 1px solid var(--border-strong);
       background: var(--bg-surface);
@@ -201,17 +191,37 @@
       padding: 6px 13px;
       border-radius: var(--radius-pill);
       cursor: pointer;
-      transition: all 0.25s var(--ease-apple);
+      transition: all 0.24s var(--ease-apple);
       white-space: nowrap;
     }
     .btn-pill:hover {
       border-color: var(--ink-primary);
       transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-pill.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-pill.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      box-shadow: 0 6px 18px rgba(0, 113, 227, 0.28);
     }
     .btn-pill.is-active {
       background: var(--ink-primary);
-      color: #fff;
+      color: #ffffff;
       border-color: var(--ink-primary);
+    }
+    .btn-pill.on-dark {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+    }
+    .btn-pill.on-dark:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.34);
     }
 
     .container {
@@ -220,9 +230,58 @@
       padding: 0 24px;
     }
 
-    /* Hero 区域 */
+    /* 全宽深空黑剧场幕布 */
+    .dark-theater {
+      width: 100%;
+      background: var(--bg-obsidian);
+      color: var(--ink-on-dark);
+      position: relative;
+      overflow: hidden;
+    }
+    .dark-theater::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(62% 48% at 50% 0%, rgba(0, 113, 227, 0.14), transparent 72%),
+        radial-gradient(45% 45% at 85% 95%, rgba(255, 59, 48, 0.08), transparent 70%);
+      pointer-events: none;
+    }
+    .dark-theater > .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ======================================================
+       Hero 首屏
+       ====================================================== */
     .hero {
-      padding: 76px 0 52px;
+      padding: 68px 0 54px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 5px 13px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 18px;
+    }
+    .eyebrow-pulse {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--rec-red);
+      animation: recPulse 2s ease-in-out infinite;
+    }
+    @keyframes recPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
     }
 
     .hero-grid {
@@ -248,17 +307,24 @@
     }
 
     .hero-lead {
-      margin-top: 22px;
-      font-size: 1.125rem;
-      line-height: 1.65;
+      margin-top: 20px;
+      font-size: 1.08rem;
+      line-height: 1.66;
       color: var(--ink-secondary);
       max-width: 58ch;
+    }
+
+    .hero-cta-row {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
     }
 
     .hero-meta-card {
       background: var(--bg-surface);
       border-radius: var(--radius-lg);
-      padding: 26px 28px;
+      padding: 24px 26px;
       border: 1px solid var(--border-hairline);
       box-shadow: var(--shadow-sm);
     }
@@ -273,121 +339,99 @@
     }
     .meta-row:first-child { padding-top: 0; }
     .meta-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .meta-key { font-size: 13px; color: var(--ink-tertiary); flex-shrink: 0; }
+    .meta-val { font-size: 13.5px; font-weight: 600; color: var(--ink-primary); text-align: right; text-wrap: balance; }
 
-    .meta-key {
-      font-size: 13px;
-      color: var(--ink-tertiary);
-      flex-shrink: 0;
-    }
-    .meta-val {
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--ink-primary);
-      text-align: right;
-      text-wrap: balance;
-    }
-
-    /* 定位横幅（深色苹果 Keynote 视觉锚点） */
+    /* 定位横幅 */
     .positioning-band {
-      margin-top: 40px;
+      margin-top: 36px;
       background: var(--bg-dark);
       color: var(--ink-on-dark);
       border-radius: var(--radius-lg);
-      padding: 40px 44px;
+      padding: 38px 42px;
       display: grid;
       grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-      gap: 36px;
+      gap: 34px;
       align-items: center;
       box-shadow: var(--shadow-lg);
     }
 
     .positioning-quote {
-      font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+      font-size: clamp(1.32rem, 2.25vw, 1.82rem);
       font-weight: 600;
-      line-height: 1.42;
+      line-height: 1.44;
       letter-spacing: -0.02em;
       text-wrap: balance;
     }
-
-    .positioning-quote em {
-      font-style: normal;
-      color: #64b5ff;
-    }
+    .positioning-quote em { font-style: normal; color: #64b5ff; }
 
     .positioning-formula {
-      background: var(--bg-dark-card);
+      background: var(--bg-dark-elevated);
       border-radius: var(--radius-md);
-      padding: 24px 26px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 22px 24px;
+      border: 1px solid var(--border-dark);
     }
-
     .formula-head {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--ink-on-dark-muted);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
+    .formula-main { font-size: 1.04rem; font-weight: 600; line-height: 1.5; color: #ffffff; }
+    .formula-sub { margin-top: 10px; font-size: 13.2px; color: var(--ink-on-dark-muted); line-height: 1.6; }
 
-    .formula-main {
-      font-size: 1.05rem;
-      font-weight: 600;
-      line-height: 1.55;
-      color: #ffffff;
-    }
-
-    .formula-sub {
-      margin-top: 12px;
-      font-size: 13.5px;
-      color: var(--ink-on-dark-muted);
-      line-height: 1.6;
-    }
-
-    /* 事实速览条 */
+    /* 事实速览条 + 数字滚动递增 */
     .fact-strip {
-      margin-top: 20px;
+      margin-top: 18px;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 14px;
     }
-
     .fact-tile {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-md);
       padding: 20px 22px;
+      transition: transform 0.25s var(--ease-apple), box-shadow 0.25s var(--ease-apple);
     }
-
+    .fact-tile:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
     .fact-num {
-      font-size: 1.75rem;
+      font-size: 1.85rem;
       font-weight: 700;
       letter-spacing: -0.03em;
       color: var(--ink-primary);
       line-height: 1.15;
     }
+    .fact-desc { margin-top: 6px; font-size: 13.3px; color: var(--ink-tertiary); line-height: 1.48; }
 
-    .fact-desc {
-      margin-top: 6px;
-      font-size: 13.5px;
-      color: var(--ink-tertiary);
-      line-height: 1.45;
-    }
-
-    /* 通用区块 */
-    section.block {
-      padding: 72px 0 12px;
-      scroll-margin-top: 64px;
+    /* ======================================================
+       升级一：iOS 语音备忘录 23 分钟声波时空轴
+       ====================================================== */
+    .timeline-theater {
+      padding: 74px 0 80px;
+      scroll-margin-top: 54px;
     }
 
     .section-head {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 24px;
+      gap: 20px;
       margin-bottom: 28px;
       flex-wrap: wrap;
     }
+
+    .section-kicker {
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .dark-theater .section-kicker { color: var(--accent-glow); }
 
     .section-title {
       font-size: clamp(1.7rem, 3vw, 2.35rem);
@@ -397,15 +441,274 @@
       color: var(--ink-primary);
       text-wrap: balance;
     }
+    .dark-theater .section-title { color: #ffffff; }
 
     .section-sub {
       margin-top: 8px;
-      font-size: 15.5px;
+      font-size: 15.2px;
       color: var(--ink-tertiary);
-      max-width: 62ch;
+      max-width: 64ch;
+    }
+    .dark-theater .section-sub { color: var(--ink-on-dark-muted); }
+
+    .vm-deck {
+      background: var(--bg-dark-card);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
     }
 
-    /* 板块一：全息标签矩阵（不对称 Bento + 交互式证据面板） */
+    .vm-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .vm-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .vm-rec-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(255, 59, 48, 0.14);
+      border: 1px solid rgba(255, 59, 48, 0.3);
+      display: grid;
+      place-items: center;
+      color: var(--rec-red);
+      flex-shrink: 0;
+    }
+    .vm-name { font-size: 15.5px; font-weight: 600; color: #ffffff; }
+    .vm-meta { font-size: 12.5px; color: var(--ink-on-dark-muted); margin-top: 2px; }
+
+    .vm-time-display {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .vm-clock {
+      font-family: var(--font-mono);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+    }
+    .vm-total {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--ink-on-dark-muted);
+    }
+
+    /* 声波轨道 */
+    .vm-wave-stage {
+      position: relative;
+      margin: 22px 0 18px;
+      padding: 20px 10px 14px;
+      background: rgba(255, 255, 255, 0.025);
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      overflow: hidden;
+    }
+
+    .vm-bars {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3px;
+      height: 76px;
+      position: relative;
+      z-index: 1;
+    }
+    .vm-bar {
+      flex: 1;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.18);
+      transition: background-color 0.3s ease, transform 0.3s var(--ease-apple);
+      min-width: 2px;
+    }
+    .vm-bar.passed { background: rgba(255, 59, 48, 0.58); }
+    .vm-bar.hot { background: #ff5b52; box-shadow: 0 0 12px rgba(255, 59, 48, 0.45); }
+
+    .vm-playhead {
+      position: absolute;
+      top: 10px;
+      bottom: 8px;
+      width: 2px;
+      background: var(--rec-red);
+      left: 10%;
+      z-index: 3;
+      pointer-events: none;
+      transition: left 0.48s var(--ease-spring);
+      box-shadow: 0 0 12px rgba(255, 59, 48, 0.75);
+    }
+    .vm-playhead::before {
+      content: "";
+      position: absolute;
+      top: -4px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--rec-red);
+      box-shadow: 0 0 0 4px rgba(255, 59, 48, 0.25);
+    }
+
+    .vm-axis-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-on-dark-muted);
+      margin-top: 10px;
+      padding: 0 2px;
+    }
+
+    /* 8 个高光刻度胶囊 */
+    .vm-markers {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .vm-marker-btn {
+      appearance: none;
+      text-align: left;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 14px;
+      padding: 11px 13px;
+      cursor: pointer;
+      color: var(--ink-on-dark);
+      font-family: inherit;
+      transition: all 0.24s var(--ease-apple);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .vm-marker-btn:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.22);
+      transform: translateY(-1px);
+    }
+    .vm-marker-btn.active {
+      background: rgba(255, 59, 48, 0.16);
+      border-color: rgba(255, 59, 48, 0.72);
+      box-shadow: 0 8px 24px rgba(255, 59, 48, 0.18);
+    }
+    .vm-m-time {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #ff6961;
+    }
+    .vm-m-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.35;
+    }
+
+    /* 三段式魔法跃迁卡：原声原话 → 稀缺标签 → 爆款选题 */
+    .vm-chain {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) 26px minmax(0, 0.85fr) 26px minmax(0, 1.15fr);
+      gap: 12px;
+      align-items: stretch;
+    }
+
+    .vm-stage-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 18px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      animation: fadeSlideIn 0.35s var(--ease-apple);
+    }
+    .vm-stage-card.is-topic {
+      background: linear-gradient(145deg, rgba(0, 113, 227, 0.18), rgba(0, 113, 227, 0.05));
+      border-color: rgba(77, 166, 255, 0.34);
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .vm-step-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--ink-on-dark-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .vm-step-tag strong { color: #ff6961; font-family: var(--font-mono); }
+
+    .vm-quote-main {
+      font-size: 15.5px;
+      font-weight: 500;
+      color: #ffffff;
+      line-height: 1.62;
+    }
+    .vm-tag-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(77, 166, 255, 0.16);
+      border: 1px solid rgba(77, 166, 255, 0.38);
+      color: #8cc8ff;
+      font-size: 14.5px;
+      font-weight: 700;
+      width: fit-content;
+    }
+    .vm-tag-why {
+      font-size: 13.5px;
+      color: var(--ink-on-dark-muted);
+      line-height: 1.55;
+    }
+    .vm-topic-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.48;
+    }
+    .vm-topic-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .vm-arrow {
+      display: grid;
+      place-items: center;
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    /* ======================================================
+       浅色白幕区块通用样式
+       ====================================================== */
+    section.block {
+      padding: 74px 0 18px;
+      scroll-margin-top: 58px;
+    }
+
+    /* 板块一：全息标签矩阵 */
     .tag-workbench {
       display: grid;
       grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
@@ -413,11 +716,7 @@
       align-items: start;
     }
 
-    .tag-groups {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
+    .tag-groups { display: flex; flex-direction: column; gap: 14px; }
 
     .tag-cluster {
       background: var(--bg-surface);
@@ -426,7 +725,6 @@
       padding: 22px 24px;
       box-shadow: var(--shadow-sm);
     }
-
     .cluster-title {
       font-size: 14.5px;
       font-weight: 600;
@@ -436,18 +734,8 @@
       align-items: center;
       justify-content: space-between;
     }
-
-    .cluster-hint {
-      font-size: 12px;
-      font-weight: 400;
-      color: var(--ink-tertiary);
-    }
-
-    .tag-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .cluster-hint { font-size: 12px; font-weight: 400; color: var(--ink-tertiary); }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .tag-chip {
       appearance: none;
@@ -462,14 +750,12 @@
       cursor: pointer;
       transition: all 0.22s var(--ease-apple);
     }
-
     .tag-chip:hover {
       border-color: var(--accent);
       color: var(--accent);
       background: var(--accent-soft);
       transform: translateY(-1px);
     }
-
     .tag-chip.active {
       background: var(--accent);
       border-color: var(--accent);
@@ -479,11 +765,11 @@
 
     .tag-inspector {
       position: sticky;
-      top: 74px;
+      top: 72px;
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-lg);
-      padding: 30px 30px;
+      padding: 28px 30px;
       box-shadow: var(--shadow-md);
       min-height: 360px;
       display: flex;
@@ -491,7 +777,6 @@
       justify-content: space-between;
       gap: 20px;
     }
-
     .inspector-badge {
       display: inline-flex;
       align-items: center;
@@ -504,7 +789,6 @@
       border-radius: var(--radius-pill);
       width: fit-content;
     }
-
     .inspector-title {
       margin-top: 14px;
       font-size: 1.55rem;
@@ -512,26 +796,13 @@
       letter-spacing: -0.025em;
       color: var(--ink-primary);
     }
-
     .inspector-block {
-      margin-top: 18px;
-      padding-top: 16px;
+      margin-top: 16px;
+      padding-top: 15px;
       border-top: 1px solid var(--border-hairline);
     }
-
-    .inspector-label {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--ink-tertiary);
-      margin-bottom: 6px;
-    }
-
-    .inspector-text {
-      font-size: 14.5px;
-      line-height: 1.65;
-      color: var(--ink-secondary);
-    }
-
+    .inspector-label { font-size: 12.5px; font-weight: 600; color: var(--ink-tertiary); margin-bottom: 6px; }
+    .inspector-text { font-size: 14.5px; line-height: 1.65; color: var(--ink-secondary); }
     .inspector-action-box {
       background: var(--bg-page);
       border-radius: var(--radius-sm);
@@ -541,66 +812,42 @@
       line-height: 1.55;
     }
 
-    /* 板块二：四大内容支柱（非等宽 Bento 排版） */
+    /* 板块二：四大内容支柱 */
     .pillars-bento {
       display: grid;
       grid-template-columns: repeat(12, 1fr);
       gap: 16px;
     }
-
     .pillar-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-lg);
-      padding: 30px 32px;
+      padding: 28px 30px;
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 18px;
     }
-
     .pillar-card.span-7 { grid-column: span 7; }
     .pillar-card.span-5 { grid-column: span 5; }
     .pillar-card.span-5-b { grid-column: span 5; }
     .pillar-card.span-7-b { grid-column: span 7; }
-
-    .pillar-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
 
     .pillar-ratio {
       font-size: 13px;
       font-weight: 600;
       padding: 5px 12px;
       border-radius: var(--radius-pill);
-      background: var(--bg-page);
-      color: var(--ink-primary);
+      display: inline-block;
     }
-
     .pillar-ratio.blue { background: var(--accent-soft); color: var(--accent); }
     .pillar-ratio.warm { background: var(--warm-soft); color: var(--warm); }
     .pillar-ratio.green { background: var(--emerald-soft); color: var(--emerald); }
     .pillar-ratio.rose { background: var(--rose-soft); color: var(--rose); }
 
-    .pillar-name {
-      font-size: 1.35rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--ink-primary);
-      margin-top: 8px;
-    }
-
-    .pillar-desc {
-      font-size: 14.5px;
-      color: var(--ink-secondary);
-      line-height: 1.65;
-      margin-top: 8px;
-    }
-
+    .pillar-name { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; margin-top: 10px; }
+    .pillar-desc { font-size: 14.5px; color: var(--ink-secondary); line-height: 1.65; margin-top: 8px; }
     .pillar-points {
       list-style: none;
       display: flex;
@@ -609,61 +856,78 @@
       padding-top: 14px;
       border-top: 1px solid var(--border-hairline);
     }
-
     .pillar-points li {
+      position: relative;
+      padding-left: 15px;
       font-size: 14px;
       color: var(--ink-primary);
-      display: flex;
-      align-items: baseline;
-      gap: 9px;
-      line-height: 1.5;
+      line-height: 1.55;
     }
-
     .dot-sm {
+      position: absolute;
+      left: 0;
+      top: 8px;
       width: 6px;
       height: 6px;
       border-radius: 50%;
       background: var(--ink-tertiary);
-      flex-shrink: 0;
-      transform: translateY(-2px);
     }
 
-    /* 板块三：高转化爆款选题库（筛选 + 展开脚本） */
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+    /* ======================================================
+       升级三 & 五b：iOS 原生分段滑块 + 16 条选题（含 iPhone 实景预览）
+       ====================================================== */
+    .ios-segment-wrap {
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 4px;
       margin-bottom: 22px;
     }
+    .ios-segment-wrap::-webkit-scrollbar { display: none; }
 
-    .filter-btn {
+    .ios-segment {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      background: rgba(118, 118, 128, 0.12);
+      padding: 4px;
+      border-radius: 14px;
+      gap: 2px;
+      min-width: max-content;
+    }
+    .ios-segment-thumb {
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      left: 4px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+      transition: transform 0.36s var(--ease-spring), width 0.36s var(--ease-spring);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .ios-seg-btn {
+      position: relative;
+      z-index: 1;
       appearance: none;
-      border: 1px solid var(--border-strong);
-      background: var(--bg-surface);
+      border: none;
+      background: transparent;
       color: var(--ink-secondary);
       font-family: inherit;
       font-size: 13.5px;
       font-weight: 500;
-      padding: 8px 16px;
-      border-radius: var(--radius-pill);
+      padding: 8px 15px;
+      border-radius: 10px;
       cursor: pointer;
-      transition: all 0.2s var(--ease-apple);
+      white-space: nowrap;
+      transition: color 0.2s ease;
     }
-    .filter-btn:hover {
+    .ios-seg-btn.active {
       color: var(--ink-primary);
-      border-color: var(--ink-primary);
-    }
-    .filter-btn.active {
-      background: var(--ink-primary);
-      border-color: var(--ink-primary);
-      color: #ffffff;
+      font-weight: 600;
     }
 
-    .topic-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
+    .topic-list { display: flex; flex-direction: column; gap: 12px; }
 
     .topic-item {
       background: var(--bg-surface);
@@ -672,15 +936,10 @@
       overflow: hidden;
       transition: box-shadow 0.25s var(--ease-apple), border-color 0.25s ease;
     }
-
-    .topic-item:hover {
-      border-color: var(--border-strong);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .topic-item.open {
-      border-color: var(--accent-border);
-      box-shadow: var(--shadow-md);
+    .topic-item:hover { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+    .topic-item.open { border-color: var(--accent-border); box-shadow: var(--shadow-md); }
+    .topic-item.flash-highlight {
+      box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.28), var(--shadow-md);
     }
 
     .topic-trigger {
@@ -688,11 +947,11 @@
       text-align: left;
       background: transparent;
       border: none;
-      padding: 20px 24px;
+      padding: 19px 24px;
       cursor: pointer;
       display: grid;
       grid-template-columns: auto minmax(0, 1fr) auto;
-      gap: 16px;
+      gap: 15px;
       align-items: center;
       font-family: inherit;
     }
@@ -712,12 +971,7 @@
     .topic-cat[data-cat="专业信任"] { background: var(--emerald-soft); color: var(--emerald); }
     .topic-cat[data-cat="转型共鸣"] { background: rgba(29, 29, 31, 0.08); color: var(--ink-primary); }
 
-    .topic-title {
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--ink-primary);
-      line-height: 1.45;
-    }
+    .topic-title { font-size: 16px; font-weight: 600; color: var(--ink-primary); line-height: 1.45; }
 
     .topic-chevron {
       width: 28px;
@@ -727,9 +981,8 @@
       display: grid;
       place-items: center;
       color: var(--ink-secondary);
-      transition: transform 0.25s var(--ease-apple), background-color 0.2s ease;
+      transition: transform 0.28s var(--ease-apple), background-color 0.2s ease;
     }
-
     .topic-item.open .topic-chevron {
       transform: rotate(180deg);
       background: var(--accent-soft);
@@ -738,50 +991,49 @@
 
     .topic-body {
       display: none;
-      padding: 0 24px 22px;
+      padding: 22px 24px 24px;
       border-top: 1px solid var(--border-hairline);
       background: var(--bg-surface-subtle);
     }
+    .topic-item.open .topic-body { display: block; }
 
-    .topic-item.open .topic-body {
-      display: block;
-    }
-
-    .topic-detail-grid {
+    /* 左右分栏：脚本详情 + iPhone 竖屏预览 */
+    .topic-split {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-      padding-top: 18px;
+      grid-template-columns: minmax(0, 1.45fr) 268px;
+      gap: 28px;
+      align-items: start;
     }
 
+    .topic-script-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .detail-cell {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 15px 18px;
+    }
     .detail-cell h4 {
-      font-size: 12.5px;
-      font-weight: 600;
+      font-size: 12px;
+      font-weight: 700;
       color: var(--ink-tertiary);
       margin-bottom: 6px;
+      letter-spacing: 0.02em;
     }
-
-    .detail-cell p {
-      font-size: 14px;
-      line-height: 1.62;
-      color: var(--ink-primary);
-    }
+    .detail-cell p { font-size: 14.3px; line-height: 1.64; color: var(--ink-primary); }
 
     .topic-footer {
-      margin-top: 16px;
-      padding-top: 14px;
-      border-top: 1px dashed var(--border-strong);
+      margin-top: 6px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
-
-    .topic-hook-note {
-      font-size: 13px;
-      color: var(--ink-tertiary);
-    }
+    .topic-hook-note { font-size: 12.8px; color: var(--ink-tertiary); }
 
     .copy-mini {
       appearance: none;
@@ -791,7 +1043,7 @@
       font-family: inherit;
       font-size: 12.5px;
       font-weight: 500;
-      padding: 5px 12px;
+      padding: 6px 13px;
       border-radius: var(--radius-pill);
       cursor: pointer;
       display: inline-flex;
@@ -799,263 +1051,682 @@
       gap: 5px;
       transition: all 0.2s ease;
     }
-    .copy-mini:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
+    .copy-mini:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* 板块四：原声金句墙 */
-    .quotes-masonry {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
+    /* iPhone 抖音竖屏实景模拟框 */
+    .iphone-frame {
+      width: 268px;
+      border-radius: 38px;
+      padding: 9px;
+      background: linear-gradient(145deg, #2d2d30, #111113);
+      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.22), inset 0 1px 1px rgba(255, 255, 255, 0.22);
+      margin: 0 auto;
     }
-
-    .quote-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-      border-radius: var(--radius-lg);
-      padding: 28px 30px;
+    .iphone-screen {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      border-radius: 30px;
+      overflow: hidden;
+      background: linear-gradient(168deg, #1b2434 0%, #0d1016 52%, #191310 100%);
+      color: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 18px;
-      transition: transform 0.28s var(--ease-apple), box-shadow 0.28s var(--ease-apple);
+      padding: 12px 13px 14px;
+    }
+    .iphone-screen[data-tone="rose"] {
+      background: linear-gradient(168deg, #331922 0%, #140c10 55%, #1e1612 100%);
+    }
+    .iphone-screen[data-tone="warm"] {
+      background: linear-gradient(168deg, #2e2014 0%, #13100d 55%, #191b22 100%);
+    }
+    .iphone-screen[data-tone="green"] {
+      background: linear-gradient(168deg, #122922 0%, #0b1210 55%, #181a1f 100%);
+    }
+    .iphone-screen[data-tone="dark"] {
+      background: linear-gradient(168deg, #202128 0%, #0e0e11 55%, #18181c 100%);
     }
 
-    .quote-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
+    .iphone-island {
+      width: 72px;
+      height: 18px;
+      border-radius: 99px;
+      background: #000000;
+      margin: 0 auto 8px;
     }
-
-    .quote-card.featured {
-      grid-column: span 2;
-      background: var(--bg-dark);
-      color: var(--ink-on-dark);
-      border-color: transparent;
-      padding: 36px 40px;
+    .iphone-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 10px;
     }
-
-    .quote-text {
-      font-size: 1.2rem;
+    .iphone-live-pill {
+      background: rgba(255, 255, 255, 0.14);
+      padding: 2px 7px;
+      border-radius: 99px;
       font-weight: 600;
-      line-height: 1.5;
-      letter-spacing: -0.015em;
-      color: var(--ink-primary);
-    }
-
-    .quote-card.featured .quote-text {
-      font-size: clamp(1.35rem, 2.2vw, 1.75rem);
       color: #ffffff;
     }
 
-    .quote-meta {
+    /* 封面大字排版预览 */
+    .iphone-cover-title {
+      margin: 12px 28px 0 2px;
+    }
+    .iphone-cover-kicker {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #ffd60a;
+      color: #111113;
+      margin-bottom: 7px;
+    }
+    .iphone-cover-big {
+      font-size: 17px;
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      text-shadow: 0 3px 14px rgba(0, 0, 0, 0.6);
+    }
+
+    /* 抖音右侧互动栏 */
+    .iphone-rail {
+      position: absolute;
+      right: 9px;
+      bottom: 118px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 11px;
+      font-size: 9.5px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+    .iphone-rail-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .iphone-avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ffd60a, #ff9f0a);
+      color: #111;
+      font-weight: 800;
+      font-size: 11px;
+      display: grid;
+      place-items: center;
+      border: 1.5px solid #fff;
+    }
+
+    /* 底部 3 秒字幕 + 热评气泡 */
+    .iphone-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .iphone-sub-box {
+      background: rgba(0, 0, 0, 0.56);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+    .iphone-sub-label {
+      font-size: 9.5px;
+      font-weight: 700;
+      color: #ffd60a;
+      margin-bottom: 3px;
+    }
+    .iphone-sub-text {
+      font-size: 11.5px;
+      line-height: 1.42;
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .iphone-comment {
+      background: rgba(255, 255, 255, 0.13);
+      backdrop-filter: blur(10px);
+      border-radius: 10px;
+      padding: 7px 9px;
+      font-size: 10.5px;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.92);
+    }
+    .iphone-comment strong {
+      color: #7cc4ff;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+    .iphone-author {
+      font-size: 10.5px;
+      color: rgba(255, 255, 255, 0.65);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* ======================================================
+       升级二 A：全宽纯黑 Apple Music 歌词聚焦式原声金句剧场
+       ====================================================== */
+    .lyrics-theater {
+      margin-top: 72px;
+      padding: 84px 0 92px;
+      scroll-margin-top: 54px;
+    }
+
+    .lyrics-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lyrics-stage {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+    }
+
+    .lyric-line {
+      text-align: left;
+      border: 1px solid transparent;
+      background: transparent;
+      border-radius: 22px;
+      padding: 18px 26px;
+      cursor: pointer;
+      transition: all 0.48s var(--ease-apple);
+      opacity: 0.28;
+      filter: blur(1.3px);
+      transform: scale(0.975);
+      transform-origin: left center;
+      font-family: inherit;
+      color: #ffffff;
+    }
+    .lyric-line:hover {
+      opacity: 0.62;
+      filter: blur(0.4px);
+    }
+    .lyric-line.near {
+      opacity: 0.45;
+      filter: blur(0.6px);
+    }
+    .lyric-line.active {
+      opacity: 1;
+      filter: blur(0);
+      transform: scale(1);
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.14);
+      padding: 28px 32px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .lyric-text {
+      font-size: clamp(1.15rem, 2.05vw, 1.55rem);
+      font-weight: 700;
+      line-height: 1.42;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      transition: font-size 0.4s var(--ease-apple), text-shadow 0.4s ease;
+    }
+    .lyric-line.active .lyric-text {
+      font-size: clamp(1.45rem, 2.75vw, 2.25rem);
+      text-shadow: 0 0 38px rgba(255, 255, 255, 0.24);
+    }
+
+    .lyric-meta {
+      margin-top: 0;
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
+      transition: all 0.4s var(--ease-apple);
+    }
+    .lyric-line.active .lyric-meta {
+      margin-top: 16px;
+      max-height: 100px;
+      opacity: 1;
     }
 
-    .quote-source {
-      font-size: 13px;
+    .lyric-speaker {
+      font-size: 13.5px;
+      color: var(--ink-on-dark-muted);
+    }
+    .lyric-use {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      background: rgba(77, 166, 255, 0.18);
+      color: #8cc8ff;
+      margin-left: 8px;
+    }
+
+    /* ======================================================
+       升级二 B：缺点炼金术 3D 弹簧翻牌揭晓
+       ====================================================== */
+    .flip-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      perspective: 1400px;
+    }
+
+    .flip-card {
+      position: relative;
+      min-height: 256px;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 256px;
+      transform-style: preserve-3d;
+      transition: transform 0.72s var(--ease-spring);
+    }
+    .flip-card.flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .flip-front {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      box-shadow: var(--shadow-sm);
+    }
+    .flip-card:hover .flip-front {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+
+    .flip-front-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--rose);
+      background: var(--rose-soft);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      width: fit-content;
+    }
+
+    .flip-weak-title {
+      font-size: 1.38rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      line-height: 1.35;
+      margin-top: 10px;
+    }
+    .flip-weak-fear {
+      font-size: 14.3px;
       color: var(--ink-tertiary);
+      margin-top: 8px;
+      line-height: 1.55;
+    }
+    .flip-hint {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      padding-top: 14px;
+      border-top: 1px solid var(--border-hairline);
     }
 
-    .quote-card.featured .quote-source {
+    .flip-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(155deg, #1c1c20 0%, #0e1726 100%);
+      color: #ffffff;
+      border: 1px solid rgba(77, 166, 255, 0.34);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.18);
+    }
+    .flip-back-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #6ce5b1;
+      background: rgba(28, 124, 84, 0.25);
+      border: 1px solid rgba(108, 229, 177, 0.3);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      width: fit-content;
+    }
+    .flip-asset-title {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.4;
+      margin-top: 10px;
+    }
+    .flip-asset-line {
+      font-size: 14.2px;
+      color: #d6e4f5;
+      line-height: 1.6;
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 10px;
+    }
+    .flip-back-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
       color: var(--ink-on-dark-muted);
     }
 
-    .quote-use {
-      font-size: 12px;
-      font-weight: 500;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      background: var(--bg-page);
-      color: var(--ink-secondary);
+    /* ======================================================
+       课后 7 天冷启动排期
+       ====================================================== */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
     }
-
-    .quote-card.featured .quote-use {
-      background: rgba(255, 255, 255, 0.12);
-      color: #e5e5ea;
-    }
-
-    .quote-card.featured .copy-mini {
-      background: rgba(255, 255, 255, 0.1);
-      border-color: rgba(255, 255, 255, 0.2);
-      color: #ffffff;
-    }
-    .quote-card.featured .copy-mini:hover {
-      background: rgba(255, 255, 255, 0.18);
-    }
-
-    /* 板块五（补充）：缺点转化术 —— 减分项如何变王炸 */
-    .alchemy-table {
+    .day-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
       box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
-
-    .alchemy-row {
-      display: grid;
-      grid-template-columns: minmax(0, 0.95fr) 36px minmax(0, 1.15fr) minmax(0, 1.1fr);
-      gap: 18px;
-      align-items: center;
-      padding: 24px 28px;
-      border-bottom: 1px solid var(--border-hairline);
-    }
-
-    .alchemy-row:last-child { border-bottom: none; }
-
-    .alchemy-row.header {
-      background: var(--bg-surface-subtle);
-      padding: 14px 28px;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--ink-tertiary);
-    }
-
-    .alchemy-weak {
-      font-weight: 600;
-      color: var(--ink-primary);
-      font-size: 15px;
-    }
-
-    .alchemy-weak span {
-      display: block;
-      margin-top: 4px;
-      font-weight: 400;
-      font-size: 13.5px;
-      color: var(--ink-tertiary);
-    }
-
-    .alchemy-arrow {
-      display: grid;
-      place-items: center;
-      color: var(--accent);
-    }
-
-    .alchemy-asset {
-      font-size: 14.5px;
-      font-weight: 600;
-      color: var(--emerald);
-      line-height: 1.5;
-    }
-
-    .alchemy-line {
-      font-size: 14px;
-      color: var(--ink-secondary);
-      line-height: 1.55;
-    }
-
-    /* 板块六（补充）：7 天冷启动排期 + 现场学员自查法 */
-    .bottom-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
-      gap: 20px;
-      align-items: start;
-    }
-
-    .roadmap-panel {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-      border-radius: var(--radius-lg);
-      padding: 28px 30px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .roadmap-step {
-      display: grid;
-      grid-template-columns: 74px minmax(0, 1fr);
-      gap: 16px;
-      padding: 16px 0;
-      border-bottom: 1px solid var(--border-hairline);
-      align-items: start;
-    }
-    .roadmap-step:first-child { padding-top: 4px; }
-    .roadmap-step:last-child { border-bottom: none; padding-bottom: 0; }
-
     .day-badge {
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 700;
       color: var(--accent);
       background: var(--accent-soft);
-      padding: 5px 10px;
+      padding: 4px 10px;
       border-radius: 8px;
-      text-align: center;
+      width: fit-content;
       font-variant-numeric: tabular-nums;
     }
+    .step-title { font-size: 15px; font-weight: 700; color: var(--ink-primary); line-height: 1.4; }
+    .step-desc { font-size: 13.4px; color: var(--ink-secondary); line-height: 1.56; }
 
-    .step-title {
-      font-size: 15.5px;
-      font-weight: 600;
-      color: var(--ink-primary);
-      line-height: 1.4;
+    /* ======================================================
+       升级四：30 秒生成你的苹果风 IP 人设卡（Canvas 出图器）
+       ====================================================== */
+    .card-studio-theater {
+      margin-top: 72px;
+      padding: 82px 0 86px;
+      scroll-margin-top: 54px;
     }
 
-    .step-desc {
-      margin-top: 4px;
-      font-size: 13.8px;
-      color: var(--ink-secondary);
-      line-height: 1.55;
+    .studio-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 32px;
+      align-items: start;
     }
 
-    .checklist-panel {
-      background: var(--bg-dark);
-      color: var(--ink-on-dark);
+    .studio-form-card {
+      background: var(--bg-dark-card);
+      border: 1px solid var(--border-dark);
       border-radius: var(--radius-lg);
       padding: 30px 30px;
-      box-shadow: var(--shadow-md);
     }
 
-    .checklist-title {
-      font-size: 1.28rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: #ffffff;
+    .skin-switcher {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
-
-    .checklist-sub {
-      margin-top: 8px;
-      font-size: 13.8px;
+    .skin-tabs {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 3px;
+      border-radius: 10px;
+      gap: 4px;
+    }
+    .skin-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
       color: var(--ink-on-dark-muted);
-      line-height: 1.6;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .skin-btn.active {
+      background: #ffffff;
+      color: #111113;
     }
 
-    .self-questions {
-      margin-top: 20px;
+    .field-group { margin-bottom: 16px; }
+    .field-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 600;
+      color: #e5e5ea;
+      margin-bottom: 7px;
+    }
+    .field-label span { color: var(--ink-on-dark-muted); font-weight: 400; font-size: 12px; }
+
+    .studio-input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 13px;
+      padding: 12px 15px;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 14.5px;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .studio-input::placeholder { color: rgba(255, 255, 255, 0.34); }
+    .studio-input:focus {
+      outline: none;
+      border-color: var(--accent-glow);
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .studio-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .btn-generate {
+      flex: 1;
+      min-width: 190px;
+      border: none;
+      background: var(--accent);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      padding: 13px 20px;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: all 0.25s var(--ease-apple);
+    }
+    .btn-generate:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 26px rgba(0, 113, 227, 0.36);
+    }
+
+    .studio-preview-col {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      align-items: center;
+      gap: 14px;
     }
-
-    .self-q {
-      background: var(--bg-dark-card);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: var(--radius-sm);
-      padding: 14px 16px;
+    .card-preview-shell {
+      width: 100%;
+      max-width: 390px;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 28px 68px rgba(0, 0, 0, 0.6);
+      background: #111;
     }
-
-    .self-q strong {
+    .card-preview-img {
       display: block;
-      font-size: 14px;
-      color: #ffffff;
-      margin-bottom: 4px;
+      width: 100%;
+      height: auto;
+      -webkit-touch-callout: default;
     }
-
-    .self-q span {
-      font-size: 13px;
+    .save-tip {
+      font-size: 12.8px;
       color: var(--ink-on-dark-muted);
-      line-height: 1.5;
-      display: block;
+      text-align: center;
     }
 
+    /* ======================================================
+       升级五 a：一键全屏大二维码毛玻璃弹窗
+       ====================================================== */
+    .qr-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      background: rgba(0, 0, 0, 0.62);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s var(--ease-apple);
+    }
+    .qr-modal.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .qr-dialog {
+      background: #ffffff;
+      color: var(--ink-primary);
+      border-radius: 32px;
+      padding: 36px 36px 30px;
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.42);
+      transform: scale(0.92) translateY(12px);
+      transition: transform 0.38s var(--ease-spring);
+      position: relative;
+    }
+    .qr-modal.open .qr-dialog {
+      transform: scale(1) translateY(0);
+    }
+
+    .qr-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background: var(--bg-page);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .qr-close:hover { background: #e5e5ea; color: var(--ink-primary); }
+
+    .qr-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 12px;
+    }
+    .qr-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+    .qr-sub {
+      font-size: 13.8px;
+      color: var(--ink-tertiary);
+      margin-top: 6px;
+    }
+    .qr-box {
+      margin: 22px auto 18px;
+      width: 248px;
+      height: 248px;
+      padding: 14px;
+      background: #ffffff;
+      border-radius: 22px;
+      border: 1px solid var(--border-hairline);
+      box-shadow: var(--shadow-md);
+      display: grid;
+      place-items: center;
+    }
+    .qr-box svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .qr-url {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-tertiary);
+      word-break: break-all;
+      margin-bottom: 16px;
+    }
+
+    /* 页脚与 Toast */
     .site-footer {
-      margin-top: 72px;
-      padding: 30px 0 56px;
-      border-top: 1px solid var(--border-hairline);
+      padding: 32px 0 56px;
       color: var(--ink-tertiary);
       font-size: 13px;
       display: flex;
@@ -1065,90 +1736,84 @@
       flex-wrap: wrap;
     }
 
-    /* Toast 提示 */
     .toast {
       position: fixed;
       bottom: 28px;
       left: 50%;
       transform: translateX(-50%) translateY(16px);
-      background: rgba(29, 29, 31, 0.92);
-      backdrop-filter: blur(12px);
+      background: rgba(29, 29, 31, 0.94);
+      backdrop-filter: blur(14px);
       color: #ffffff;
       font-size: 13.5px;
       font-weight: 500;
       padding: 10px 20px;
       border-radius: var(--radius-pill);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.25s ease, transform 0.25s var(--ease-apple);
       z-index: 999;
+      white-space: nowrap;
     }
     .toast.show {
       opacity: 1;
       transform: translateX(-50%) translateY(0);
     }
 
-    /* 响应式适配 */
-    @media (max-width: 960px) {
+    /* ======================================================
+       响应式适配（桌面端 / 平板 / 微信移动端）
+       ====================================================== */
+    @media (max-width: 1024px) {
+      .roadmap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .vm-markers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .vm-chain {
+        grid-template-columns: 1fr;
+      }
+      .vm-arrow { transform: rotate(90deg); height: 22px; }
+    }
+
+    @media (max-width: 920px) {
       .hero-grid,
       .positioning-band,
       .tag-workbench,
-      .bottom-grid {
+      .studio-grid,
+      .topic-split {
         grid-template-columns: 1fr;
       }
-      .fact-strip {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .fact-strip { grid-template-columns: repeat(2, 1fr); }
       .pillar-card.span-7,
       .pillar-card.span-5,
       .pillar-card.span-5-b,
-      .pillar-card.span-7-b {
-        grid-column: span 12;
-      }
-      .quotes-masonry {
-        grid-template-columns: 1fr;
-      }
-      .quote-card.featured {
-        grid-column: span 1;
-      }
-      .topic-detail-grid {
-        grid-template-columns: 1fr;
-      }
-      .alchemy-row {
-        grid-template-columns: 1fr;
-        gap: 10px;
-      }
-      .alchemy-row.header { display: none; }
-      .alchemy-arrow { justify-content: start; transform: rotate(90deg); }
+      .pillar-card.span-7-b { grid-column: span 12; }
+      .flip-grid { grid-template-columns: 1fr; }
       .tag-inspector { position: static; min-height: auto; }
+      .nav-links { display: none; }
     }
 
     @media (max-width: 600px) {
-      .hero { padding-top: 44px; }
-      .positioning-band { padding: 28px 24px; }
-      .nav-links, .nav-actions { display: none; }
-      .fact-strip { grid-template-columns: 1fr; }
-      .meta-row {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 3px;
-      }
+      .container { padding: 0 16px; }
+      .nav-inner { padding: 0 16px; }
+      #stageToggle { display: none; }
+      .hero { padding: 40px 0 38px; }
+      .positioning-band { padding: 26px 22px; }
+      .fact-strip { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .fact-tile { padding: 16px 15px; }
+      .fact-num { font-size: 1.55rem; }
+      .vm-deck { padding: 20px 18px; }
+      .vm-markers { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .meta-row { flex-direction: column; align-items: flex-start; gap: 3px; }
       .meta-val { text-align: left; }
-      .topic-trigger {
-        grid-template-columns: minmax(0, 1fr) auto;
-      }
-      .topic-cat {
-        grid-column: 1 / -1;
-        width: fit-content;
-      }
-    }
-
-    @media print {
-      .top-nav, .filter-bar, .copy-mini, .btn-pill { display: none !important; }
-      .topic-body { display: block !important; }
-      body { background: #fff; }
-      .pillar-card, .quote-card, .topic-item, .roadmap-panel { break-inside: avoid; }
+      .topic-trigger { grid-template-columns: minmax(0, 1fr) auto; padding: 16px 18px; }
+      .topic-cat { grid-column: 1 / -1; width: fit-content; }
+      .topic-body { padding: 16px 16px 20px; }
+      .roadmap-grid { grid-template-columns: 1fr; }
+      .lyric-line { padding: 14px 16px; }
+      .lyric-line.active { padding: 20px 18px; }
+      .flip-card, .flip-inner { min-height: 280px; }
+      .flip-face { padding: 22px 20px; }
+      .studio-form-card { padding: 22px 18px; }
+      .qr-dialog { padding: 28px 22px 24px; }
+      .qr-box { width: 216px; height: 216px; }
     }
   </style>
 </head>
@@ -1159,17 +1824,27 @@
     <div class="nav-inner">
       <a class="brand-mark" href="#top">
         <span class="brand-dot" aria-hidden="true"></span>
-        <span>大小王课程现场 · IP 拆解样板</span>
+        <span>大小王现场 · IP 拆解样板</span>
       </a>
       <nav class="nav-links" aria-label="页面章节">
+        <a href="#waveform">声波时空轴</a>
         <a href="#tags">标签图谱</a>
         <a href="#pillars">内容矩阵</a>
-        <a href="#topics">爆款选题</a>
-        <a href="#quotes">原声金句</a>
-        <a href="#alchemy">缺点转化</a>
-        <a href="#roadmap">7天落地</a>
+        <a href="#topics">16条脚本</a>
+        <a href="#quotes">黑幕金句</a>
+        <a href="#alchemy">3D翻牌</a>
+        <a href="#studio">生成IP卡</a>
       </nav>
       <div class="nav-actions">
+        <button id="qrBtn" class="btn-pill primary" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+            <path d="M14 14h3v3h-3zM20 14v3h-1M14 20h6"></path>
+          </svg>
+          现场扫码
+        </button>
         <button id="stageToggle" class="btn-pill" type="button" aria-pressed="false">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="2" y="3" width="20" height="14" rx="2"></rect>
@@ -1182,9 +1857,14 @@
     </div>
   </header>
 
-  <main id="top" class="container">
-    <!-- Hero 首屏 -->
+  <!-- 首屏浅色苹果幕 -->
+  <div id="top" class="container">
     <section class="hero">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-pulse" aria-hidden="true"></span>
+        2026-12-29 课程现场 · 23 分钟真实录音实时拆解
+      </div>
+
       <div class="hero-grid">
         <div>
           <h1 class="hero-title">
@@ -1194,6 +1874,10 @@
           <p class="hero-lead">
             基于课程现场大小王（冠峰、月娇）对<strong>河北霸州「洪涛瓷砖超市」于洪涛大哥与花姐</strong>的即时拆解录音整理。好人设从来不是写出来的，而是把老板本来就有的“真”，放到镜头前被看见。
           </p>
+          <div class="hero-cta-row">
+            <a class="btn-pill primary" href="#waveform" style="text-decoration:none; padding: 9px 18px; font-size: 13.5px;">点开 23 分钟声波时空轴</a>
+            <a class="btn-pill" href="#studio" style="text-decoration:none; padding: 9px 18px; font-size: 13.5px;">30 秒生成我的苹果风 IP 名片</a>
+          </div>
         </div>
 
         <aside class="hero-meta-card" aria-label="拆解对象档案">
@@ -1215,12 +1899,12 @@
           </div>
           <div class="meta-row">
             <span class="meta-key">现场拆解录音</span>
-            <span class="meta-val tabular">2026-12-29 · 09:18–09:41（23分钟）</span>
+            <span class="meta-val tabular">2026-12-29 · 09:18–09:41（23分25秒）</span>
           </div>
         </aside>
       </div>
 
-      <!-- 核心定位锚点（深色 Keynote 视觉区） -->
+      <!-- 核心定位锚点 -->
       <div class="positioning-band">
         <div>
           <p class="positioning-quote">
@@ -1243,31 +1927,97 @@
         </div>
       </div>
 
-      <!-- 4 个关键事实切面 -->
+      <!-- 4 个关键事实切面（视口滚动数字递增） -->
       <div class="fact-strip">
         <div class="fact-tile">
-          <div class="fact-num tabular">20 年</div>
+          <div class="fact-num tabular" data-count="20" data-suffix=" 年">20 年</div>
           <div class="fact-desc">2007年6月30日接手霸州店，直接拿真名做店招「洪涛瓷砖超市」</div>
         </div>
         <div class="fact-tile">
-          <div class="fact-num tabular">7 趟</div>
+          <div class="fact-num tabular" data-count="7" data-suffix=" 趟">7 趟</div>
           <div class="fact-desc">带员工走遍三亚(3次)、哈尔滨(2次)、云南、成都，没挣钱也要有快乐</div>
         </div>
         <div class="fact-tile">
-          <div class="fact-num tabular">700万+</div>
+          <div class="fact-num tabular" data-count="700" data-suffix="万+">700万+</div>
           <div class="fact-desc">老大（衡水系→南方医科大）奖状铺满屋，天然验证过大众好感网感</div>
         </div>
         <div class="fact-tile">
-          <div class="fact-num tabular">50 万</div>
+          <div class="fact-num tabular" data-count="50" data-suffix=" 万">50 万</div>
           <div class="fact-desc">和大小王16年同行情谊，缺钱拿三五十万不用打欠条的硬核人品背书</div>
         </div>
       </div>
     </section>
+  </div>
 
+  <!-- ======================================================
+       全宽深空黑剧场 #1：升级一 · iOS 语音备忘录 23 分钟声波时空轴
+       ====================================================== -->
+  <section id="waveform" class="dark-theater timeline-theater">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">VOICE MEMOS · 23:25 实时录音解构</div>
+          <h2 class="section-title">23 分钟录音声波时空轴</h2>
+          <p class="section-sub">点击下方任意时间刻度，亲眼看“台上随口聊的一句大白话”，如何 1 秒跃迁成「稀缺标签 → 百万爆款选题」。</p>
+        </div>
+        <div class="lyrics-controls">
+          <button id="vmPrevBtn" class="btn-pill on-dark" type="button">← 上一高光</button>
+          <button id="vmNextBtn" class="btn-pill on-dark" type="button">下一高光 →</button>
+        </div>
+      </div>
+
+      <div class="vm-deck">
+        <div class="vm-header">
+          <div class="vm-title-wrap">
+            <div class="vm-rec-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="23"></line>
+                <line x1="8" y1="23" x2="16" y2="23"></line>
+              </svg>
+            </div>
+            <div>
+              <div class="vm-name">大小王课程现场 · 洪涛瓷砖超市即时拆解.m4a</div>
+              <div class="vm-meta">2026-12-29 09:18 · 8 处高能流量引爆点已标定</div>
+            </div>
+          </div>
+          <div class="vm-time-display">
+            <span id="vmClock" class="vm-clock tabular">02:23</span>
+            <span class="vm-total tabular">/ 23:25</span>
+          </div>
+        </div>
+
+        <!-- 声波可视化轨道 -->
+        <div class="vm-wave-stage">
+          <div id="vmPlayhead" class="vm-playhead" aria-hidden="true"></div>
+          <div id="vmBars" class="vm-bars" aria-hidden="true"></div>
+          <div class="vm-axis-ticks">
+            <span>00:00</span>
+            <span>05:00</span>
+            <span>10:00</span>
+            <span>15:00</span>
+            <span>20:00</span>
+            <span>23:25</span>
+          </div>
+        </div>
+
+        <!-- 8 个时间刻度选择器 -->
+        <div id="vmMarkers" class="vm-markers" role="tablist" aria-label="23分钟录音高光时间刻度"></div>
+
+        <!-- 三段式跃迁卡片 -->
+        <div id="vmChain" class="vm-chain" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 浅色白幕区块：标签图谱 + 内容矩阵 + 16 条选题（含 iPhone 预览） -->
+  <div class="container">
     <!-- 板块一：全息人物标签图谱 -->
     <section id="tags" class="block">
       <div class="section-head">
         <div>
+          <div class="section-kicker">IDENTITY MATRIX</div>
           <h2 class="section-title">全息人物标签图谱</h2>
           <p class="section-sub">点击任意标签，查看它在 23 分钟录音里的真实证据，以及为什么能让装修业主和同行瞬间产生信任。</p>
         </div>
@@ -1278,8 +2028,8 @@
 
         <aside class="tag-inspector" id="tagInspector" aria-live="polite">
           <div>
-            <span class="inspector-badge" id="insGroup">外在反差</span>
-            <h3 class="inspector-title" id="insTitle">凌晨四点晨跑的自律老兵</h3>
+            <span class="inspector-badge" id="insGroup">外在反差与自律</span>
+            <h3 class="inspector-title" id="insTitle">凌晨四点晨跑老兵</h3>
 
             <div class="inspector-block">
               <div class="inspector-label">录音里的真实证据</div>
@@ -1301,6 +2051,7 @@
     <section id="pillars" class="block">
       <div class="section-head">
         <div>
+          <div class="section-kicker">CONTENT ARCHITECTURE</div>
           <h2 class="section-title">四大内容支柱与更新配比</h2>
           <p class="section-sub">不靠硬广吆喝，用四条互相咬合的内容线，把“东北大哥的好感”自然导向“霸州买砖找洪涛”。</p>
         </div>
@@ -1309,9 +2060,7 @@
       <div class="pillars-bento">
         <article class="pillar-card span-7">
           <div>
-            <div class="pillar-top">
-              <span class="pillar-ratio rose tabular">占比 30% · 破圈吸粉引擎</span>
-            </div>
+            <span class="pillar-ratio rose tabular">占比 30% · 破圈吸粉引擎</span>
             <h3 class="pillar-name">初恋夫妻与“预制菜”烟火日常</h3>
             <p class="pillar-desc">
               结婚几十年没让媳妇做过一顿饭、隔两条街的 18 岁初恋、喊媳妇“老板”、发朋友圈让全网男同胞挨骂。这条线自带极强评论区互动基因，是天然的公域流量放大器。
@@ -1326,9 +2075,7 @@
 
         <article class="pillar-card span-5">
           <div>
-            <div class="pillar-top">
-              <span class="pillar-ratio warm tabular">占比 20% · 格局圈粉</span>
-            </div>
+            <span class="pillar-ratio warm tabular">占比 20% · 格局圈粉</span>
             <h3 class="pillar-name">通透老板与团队江湖</h3>
             <p class="pillar-desc">
               经济承压期，大家最爱看“不画大饼、真把员工当人看”的好老板。带员工 7 趟远行，比任何企业文化上墙都管用。
@@ -1343,9 +2090,7 @@
 
         <article class="pillar-card span-5-b">
           <div>
-            <div class="pillar-top">
-              <span class="pillar-ratio blue tabular">占比 20% · 同频留存</span>
-            </div>
+            <span class="pillar-ratio blue tabular">占比 20% · 同频留存</span>
             <h3 class="pillar-name">80 后实体老兵的转型日记</h3>
             <p class="pillar-desc">
               不装成功学大师，坦诚记录 20 年老兵打破固有思维、学短视频、保本破局的全过程，天然吸引全网实体老板与本地装修决策者。
@@ -1360,9 +2105,7 @@
 
         <article class="pillar-card span-7-b">
           <div>
-            <div class="pillar-top">
-              <span class="pillar-ratio green tabular">占比 30% · 成交变现底座</span>
-            </div>
+            <span class="pillar-ratio green tabular">占比 30% · 成交变现底座</span>
             <h3 class="pillar-name">“虎大哥”20 年实在卖砖避坑录</h3>
             <p class="pillar-desc">
               建材行业水深、套路多。把“宁可自己被骗一万件尾货砖，也绝不把带黑点的砖当优等品卖给客户”的实诚底色，直接翻译成业主听得懂的选砖大白话。
@@ -1377,187 +2120,287 @@
       </div>
     </section>
 
-    <!-- 板块三：可直接开拍的 16 条爆款选题库 -->
+    <!-- 板块三：升级三 · 16 条爆款选题库（iOS 分段滑块 + iPhone 竖屏实景预览框） -->
     <section id="topics" class="block">
       <div class="section-head">
         <div>
+          <div class="section-kicker">READY-TO-SHOOT SCRIPTS + IPHONE PREVIEW</div>
           <h2 class="section-title">16 条可直接开拍的爆款选题库</h2>
-          <p class="section-sub">全部直接脱胎于刚才 23 分钟的真实对话。点击任意选题展开「黄金 3 秒开头 · 叙事结构 · 落地拍法与转化钩子」。</p>
+          <p class="section-sub">点击任意选题，左侧看完整拍摄脚本，右侧同步预览 <strong>iPhone 抖音成片封面大字、前 3 秒字幕与热评效果</strong>。</p>
         </div>
         <button id="expandAllBtn" class="btn-pill" type="button">展开全部脚本</button>
       </div>
 
-      <div class="filter-bar" id="topicFilters" role="tablist" aria-label="选题分类筛选"></div>
-      <div class="topic-list" id="topicList"></div>
-    </section>
-
-    <!-- 板块四：原声金句墙 -->
-    <section id="quotes" class="block">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">录音原声金句墙</h2>
-          <p class="section-sub">不做矫情鸡汤，保留东北大哥脱口而出的粗糙质感与真实力量。点击即可一键复制，直接用作口播开头、标题或朋友圈。</p>
+      <div class="ios-segment-wrap">
+        <div class="ios-segment" id="topicFilters" role="tablist" aria-label="选题分类筛选">
+          <div class="ios-segment-thumb" id="segmentThumb" aria-hidden="true"></div>
         </div>
       </div>
 
-      <div class="quotes-masonry" id="quotesGrid"></div>
+      <div class="topic-list" id="topicList"></div>
     </section>
+  </div>
 
-    <!-- 板块五（补充）：缺点转化术 -->
+  <!-- ======================================================
+       全宽深空黑剧场 #2：升级二 A · Apple Music 歌词聚焦式原声金句墙
+       ====================================================== -->
+  <section id="quotes" class="dark-theater lyrics-theater">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">VERBATIM QUOTES · APPLE MUSIC LYRICS STAGE</div>
+          <h2 class="section-title">原声金句剧场</h2>
+          <p class="section-sub">点击任意一句（或点击领读按钮）瞬间放大聚焦，其余退后虚化——适合大屏逐句领读，点击即可一键复制。</p>
+        </div>
+        <div class="lyrics-controls">
+          <button id="lyricPrev" class="btn-pill on-dark" type="button">↑ 上一句</button>
+          <button id="lyricNext" class="btn-pill on-dark" type="button">↓ 下一句</button>
+          <button id="lyricAuto" class="btn-pill on-dark" type="button">自动领读</button>
+        </div>
+      </div>
+
+      <div class="lyrics-stage" id="lyricsStage"></div>
+    </div>
+  </section>
+
+  <!-- 浅色白幕区块：升级二 B（缺点炼金术 3D 翻牌） + 课后 7 天冷启动 -->
+  <div class="container">
     <section id="alchemy" class="block">
       <div class="section-head">
         <div>
-          <h2 class="section-title">补充洞察：把“减分项”炼成流量王炸</h2>
-          <p class="section-sub">现场很多老板担心“我没挣到钱、我笨、我踩过坑，能拍吗？”看洪涛大哥的 4 个脆弱面，如何变成全网最稀缺的信任资产。</p>
+          <div class="section-kicker">3D FLIP ALCHEMY · 现场互动揭晓</div>
+          <h2 class="section-title">缺点炼金术：把“减分项”翻成流量王炸</h2>
+          <p class="section-sub">默认只展示老板最担心的弱点，台上讲到哪一条，<strong>点击卡片 3D 翻转揭晓</strong>背后的顶级信任资产与口播话术。</p>
         </div>
+        <button id="flipAllBtn" class="btn-pill" type="button">全部翻开揭晓</button>
       </div>
 
-      <div class="alchemy-table">
-        <div class="alchemy-row header">
-          <div>原本担心的“减分项”</div>
-          <div></div>
-          <div>短视频里的“高信任资产”</div>
-          <div>可直接落地的表达角度</div>
-        </div>
-
-        <div class="alchemy-row">
-          <div class="alchemy-weak">
-            今年确实没挣到钱
-            <span>担心说出来丢人、显得店里没实力</span>
-          </div>
-          <div class="alchemy-arrow" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-          </div>
-          <div class="alchemy-asset">极度稀缺的“反吹牛真实感” + 极致老板格局</div>
-          <div class="alchemy-line">“今年确实没挣钱，但我还是咬牙带员工去了成都——利润薄了，人情不能薄。”</div>
-        </div>
-
-        <div class="alchemy-row">
-          <div class="alchemy-weak">
-            太“虎”，被骗 1 万件黑点尾货砖
-            <span>觉得老板不够精明，被人坑过很尴尬</span>
-          </div>
-          <div class="alchemy-arrow" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-          </div>
-          <div class="alchemy-asset">建材行业最硬核的“老实人防骗背书”</div>
-          <div class="alchemy-line">“同行都笑我眼里没坏人，连进货都被坑过——所以我绝对不会拿次品坑你们装修的钱。”</div>
-        </div>
-
-        <div class="alchemy-row">
-          <div class="alchemy-weak">
-            干了 20 年固有思维、很迷茫无力
-            <span>害怕在同行和老客户面前暴露焦虑</span>
-          </div>
-          <div class="alchemy-arrow" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-          </div>
-          <div class="alchemy-asset">养成系“80后老兵二次创业”追剧粘性</div>
-          <div class="alchemy-line">“开了 20 年瓷砖店，今天坐进教室当小学生。大家监督我，看今年能不能把局解开！”</div>
-        </div>
-
-        <div class="alchemy-row">
-          <div class="alchemy-weak">
-            做饭凉了被媳妇吐槽“预制菜”
-            <span>生活琐碎、怕太接地气没老板架子</span>
-          </div>
-          <div class="alchemy-arrow" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-          </div>
-          <div class="alchemy-asset">自带喜感的“好丈夫/好男人”记忆锤</div>
-          <div class="alchemy-line">不需要高大上老板架子！一个凌晨四点给媳妇做“预制菜”的实在大哥，客户进店第一眼就想找他聊。</div>
-        </div>
-      </div>
+      <div class="flip-grid" id="flipGrid"></div>
     </section>
 
-    <!-- 板块六（补充）：课后 7 天冷启动排期 + 现场学员举一反三自查卡 -->
     <section id="roadmap" class="block">
       <div class="section-head">
         <div>
-          <h2 class="section-title">课后 7 天冷启动排期 · 以及给现场学员的作业</h2>
-          <p class="section-sub">听懂不算学会，回去立刻拍出第一批样片才算解局。右侧卡片送给现场每一位老板，5 分钟套用同款拆解法。</p>
+          <div class="section-kicker">7-DAY LAUNCH SPRINT</div>
+          <h2 class="section-title">课后 7 天冷启动排期</h2>
+          <p class="section-sub">听懂不算学会，回去立刻拍出这 5 条样片才算解局——情绪破冰、夫妻吸粉、专业转化、家风拉升、连续剧锁粉一步到位。</p>
         </div>
       </div>
 
-      <div class="bottom-grid">
-        <div class="roadmap-panel">
-          <div class="roadmap-step">
-            <div class="day-badge">DAY 1</div>
-            <div>
-              <div class="step-title">第一枪：立住“真老板”人设（情绪破冰）</div>
-              <div class="step-desc">直接发「今年卖砖没挣到钱，我还是咬牙带员工去成都玩了 5 天」，混剪员工拍的成都 Vlog + 洪涛店里走心口播，快速激活老粉与同城推荐。</div>
-            </div>
-          </div>
-          <div class="roadmap-step">
-            <div class="day-badge">DAY 2</div>
-            <div>
-              <div class="step-title">第二枪：夫妻喜剧反差（评论区爆量）</div>
-              <div class="step-desc">实拍早上 4 点多洗菜、跑完 5 公里回家，花姐入镜吐槽“你这不就是预制菜吗”，结尾自然带出“18 岁初恋到现在，结婚几十年没让她做过饭”。</div>
-            </div>
-          </div>
-          <div class="roadmap-step">
-            <div class="day-badge">DAY 4</div>
-            <div>
-              <div class="step-title">第三枪：实诚老兵转专业（信任转化）</div>
-              <div class="step-desc">站在仓库砖堆前讲“当年太虎，被人骗过 1 万件黑点尾货砖”，手把手教霸州业主怎么用手机灯 10 秒看懂优等品和瑕疵砖。</div>
-            </div>
-          </div>
-          <div class="roadmap-step">
-            <div class="day-badge">DAY 5</div>
-            <div>
-              <div class="step-title">第四枪：借势 700 万爆款基因（家风好感）</div>
-              <div class="step-desc">复盘那条 24 万赞的奖状视频：不炫耀成绩，只聊一个卖砖 20 年的东北老爸怎么靠“每天早起跑步、言传身教”影响衡水学霸老大。</div>
-            </div>
-          </div>
-          <div class="roadmap-step">
-            <div class="day-badge">DAY 7</div>
-            <div>
-              <div class="step-title">第五枪：开启连续剧（长期追更钩子）</div>
-              <div class="step-desc">发起「20 年传统瓷砖店转型日记」合集，直面“保住本儿、破掉固有思维”的真实挑战，并联动大小王 16 年同行友谊做背书。</div>
-            </div>
-          </div>
-        </div>
-
-        <aside class="checklist-panel">
-          <h3 class="checklist-title">现场学员 5 分钟自我挖掘法</h3>
-          <p class="checklist-sub">刚才我们怎么挖出洪涛大哥的 6 组标签，现在请同桌两人互夸互问，立刻填出你自己的 5 张王牌：</p>
-
-          <div class="self-questions">
-            <div class="self-q">
-              <strong>1. 挖一个“别人佩服你坚持多年”的小习惯</strong>
-              <span>如洪涛 2018 年起的晨跑 5 公里、凌晨 4 点做饭——小坚持最立人设。</span>
-            </div>
-            <div class="self-q">
-              <strong>2. 挖一件“你吃过亏、显得有点笨/虎”的真事</strong>
-              <span>如被骗 1 万件尾货砖——吃过的亏，恰恰是你绝不坑客户的铁证。</span>
-            </div>
-            <div class="self-q">
-              <strong>3. 挖一段“家人或员工愿意替你说话”的关系细节</strong>
-              <span>夫妻分工、带员工旅游、孩子成长——旁人眼里的你，比自夸可信 10 倍。</span>
-            </div>
-            <div class="self-q">
-              <strong>4. 挖一个“你现在最真实、最挠头的经营卡点”</strong>
-              <span>敢说出“业绩难、费用减不了、想保住本儿”，就立刻赢了 99% 装成功的同行。</span>
-            </div>
-            <div class="self-q">
-              <strong>5. 挖一条“过去已经验证过观众爱看”的旧素材</strong>
-              <span>翻一翻你点赞最高的朋友圈或旧视频（如洪涛的奖状视频），那就是你的流量密码。</span>
-            </div>
-          </div>
-        </aside>
+      <div class="roadmap-grid">
+        <article class="day-card">
+          <span class="day-badge">DAY 1</span>
+          <h3 class="step-title">第一枪：立住“真老板”</h3>
+          <p class="step-desc">发「今年卖砖没挣钱，还是咬牙带员工游成都 5 天」，混剪员工 Vlog + 走心口播，瞬间激活同城推荐。</p>
+        </article>
+        <article class="day-card">
+          <span class="day-badge">DAY 2</span>
+          <h3 class="step-title">第二枪：夫妻喜剧反差</h3>
+          <p class="step-desc">清晨 4 点洗菜晨跑，花姐补刀“你这不就是预制菜”，自然带出 18 岁初恋背景，引爆评论区。</p>
+        </article>
+        <article class="day-card">
+          <span class="day-badge">DAY 4</span>
+          <h3 class="step-title">第三枪：被骗史转专业</h3>
+          <p class="step-desc">仓库砖堆前自曝“被骗 1 万件黑点尾货砖”，手把手教霸州业主手机灯 10 秒验砖避坑。</p>
+        </article>
+        <article class="day-card">
+          <span class="day-badge">DAY 5</span>
+          <h3 class="step-title">第四枪：接住 700 万家风</h3>
+          <p class="step-desc">复盘 24 万赞奖状视频后续，聊普通生意人家庭靠“早起跑步、父母恩爱”带出学霸老大。</p>
+        </article>
+        <article class="day-card">
+          <span class="day-badge">DAY 7</span>
+          <h3 class="step-title">第五枪：开启转型连续剧</h3>
+          <p class="step-desc">发起《20 年传统瓷砖店转型日记》合集，联动大小王 16 年同行友谊，形成长期追更钩子。</p>
+        </article>
       </div>
     </section>
+  </div>
 
+  <!-- ======================================================
+       全宽深空黑剧场 #3：升级四 · 30 秒生成我的苹果风 IP 名片（Canvas 出图器）
+       ====================================================== -->
+  <section id="studio" class="dark-theater card-studio-theater">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">INTERACTIVE WORKSHOP · 全场学员群接龙</div>
+          <h2 class="section-title">30 秒生成你的「苹果风 IP 人设卡」</h2>
+          <p class="section-sub">看完洪涛大哥的拆解，现在轮到你！填 4 个大白话真问题，当场合成高清竖版苹果名片 + 3 条专属爆款开头，长按保存发课程群接龙。</p>
+        </div>
+      </div>
+
+      <div class="studio-grid">
+        <div class="studio-form-card">
+          <div class="skin-switcher">
+            <div style="font-size:13.5px; font-weight:600; color:#fff;">卡片风格</div>
+            <div class="skin-tabs" role="tablist" aria-label="名片皮肤切换">
+              <button class="skin-btn active" type="button" data-skin="dark">深空黑钛金</button>
+              <button class="skin-btn" type="button" data-skin="light">极简冰川白</button>
+            </div>
+            <button id="fillExampleBtn" class="btn-pill on-dark" type="button">一键填入洪涛示例</button>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="inpName">1. 你的称呼 + 城市与行业<span>例：霸州 · 洪涛瓷砖超市 20年</span></label>
+            <input id="inpName" class="studio-input" type="text" maxlength="32" value="于洪涛 · 霸州卖瓷砖 20 年" placeholder="例：张姐 · 廊坊做全屋定制 12 年" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="inpHabit">2. 坚持多年的一个小习惯<span>最立人设的自律细节</span></label>
+            <input id="inpHabit" class="studio-input" type="text" maxlength="44" value="每天凌晨4点起床给初恋媳妇做早饭，坚持晨跑5公里" placeholder="例：每天早7点亲自巡检工地，坚持记客户手写账本" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="inpLoss">3. 吃过最实在的一个亏<span>最硬核的反套路信任背书</span></label>
+            <input id="inpLoss" class="studio-input" type="text" maxlength="44" value="太实诚轻信尾货，被人坑过1万件带黑点的瓷砖" placeholder="例：帮客户垫资返工赔过8万，从此绝不碰劣质材料" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="inpTruth">4. 今年最想说的一句大实话<span>赢过99%装成功同行的共鸣点</span></label>
+            <input id="inpTruth" class="studio-input" type="text" maxlength="48" value="今年确实没挣着钱，但还是咬牙带员工去成都玩了5天" placeholder="例：今年房租人工减不了，但我绝不偷工减料砸20年招牌" />
+          </div>
+
+          <div class="studio-actions">
+            <button id="genCardBtn" class="btn-generate" type="button">生成高清苹果风 IP 名片</button>
+            <button id="downloadCardBtn" class="btn-pill on-dark" type="button" style="padding: 12px 18px; border-radius: 14px;">下载 PNG 图片</button>
+          </div>
+        </div>
+
+        <div class="studio-preview-col">
+          <div class="card-preview-shell">
+            <canvas id="ipCanvas" width="1080" height="1620" style="display:none;"></canvas>
+            <img id="ipCardImg" class="card-preview-img" alt="专属苹果风 IP 人设名片预览" />
+          </div>
+          <div class="save-tip">手机/微信端可直接 <strong>长按上方高清图片</strong> 保存相册，发课程群接龙或晒朋友圈</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <div class="container">
     <footer class="site-footer">
-      <div>课程现场即时拆解成品 · 依据「得到大脑」2026-12-29 现场 23 分钟录音整理与延展</div>
-      <div>可本地直接打开投屏，亦可转发学员群在手机端浏览</div>
+      <div>大小王课程现场即时拆解 · B 档苹果发布会完整升级版 · 依据「得到大脑」2026-12-29 23 分钟录音整理</div>
+      <div>零外部 CDN 依赖 · 微信内置浏览器与大屏投屏双端丝滑适配</div>
     </footer>
-  </main>
+  </div>
+
+  <!-- 升级五 a：一键全屏大二维码毛玻璃弹窗（内置真实矢量 SVG，零图床依赖） -->
+  <div id="qrModal" class="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qrDialogTitle">
+    <div class="qr-dialog">
+      <button id="qrClose" class="qr-close" type="button" aria-label="关闭二维码弹窗">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div class="qr-badge">课程现场专属 · 手机实时互动</div>
+      <h3 id="qrDialogTitle" class="qr-title">微信扫码 · 领走整套拆解</h3>
+      <p class="qr-sub">领取 16 条爆款脚本、体验 3D 翻牌 &amp; 30 秒生成你的苹果风 IP 名片</p>
+      <div class="qr-box">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="洪涛瓷砖超市拆解页二维码">
+          <path fill="#ffffff" d="M0 0h37v37H0z"/>
+          <path stroke="#1d1d1f" d="M2 2.5h7m2 0h4m1 0h1m3 0h6m2 0h7M2 3.5h1m5 0h1m1 0h2m2 0h2m1 0h2m2 0h1m3 0h1m2 0h1m5 0h1M2 4.5h1m1 0h3m1 0h1m2 0h1m5 0h3m2 0h2m2 0h1m1 0h1m1 0h3m1 0h1M2 5.5h1m1 0h3m1 0h1m2 0h1m4 0h1m1 0h2m1 0h2m3 0h1m1 0h1m1 0h3m1 0h1M2 6.5h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h1m4 0h5m1 0h1m1 0h3m1 0h1M2 7.5h1m5 0h1m2 0h3m1 0h1m1 0h3m1 0h3m1 0h2m1 0h1m5 0h1M2 8.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M12 9.5h2m1 0h2m2 0h1m3 0h2M2 10.5h1m1 0h1m1 0h1m1 0h1m5 0h2m1 0h2m1 0h2m1 0h1m2 0h1m3 0h1m2 0h1M3 11.5h3m3 0h1m2 0h1m1 0h1m1 0h2m1 0h3m1 0h1m2 0h4m3 0h2M3 12.5h6m3 0h1m1 0h1m1 0h1m2 0h2m1 0h3m1 0h1m2 0h1m2 0h1M3 13.5h1m6 0h1m2 0h3m3 0h3m1 0h4m1 0h1m1 0h1m3 0h1M2 14.5h2m1 0h5m1 0h1m2 0h1m1 0h2m1 0h2m1 0h1m1 0h1m2 0h2m1 0h2M3 15.5h1m1 0h2m3 0h1m1 0h3m7 0h1m3 0h1m1 0h1m2 0h1m2 0h1M3 16.5h1m4 0h2m1 0h4m1 0h2m1 0h1m3 0h1m3 0h1m1 0h1m1 0h1m1 0h2M2 17.5h3m1 0h1m3 0h5m1 0h1m2 0h3m1 0h1m4 0h2m3 0h1M4 18.5h1m2 0h8m2 0h4m2 0h1m1 0h1m1 0h2m3 0h1M5 19.5h3m1 0h5m2 0h1m1 0h1m1 0h1m1 0h1m3 0h4m3 0h1M4 20.5h1m2 0h3m2 0h1m6 0h2m2 0h2m7 0h3M2 21.5h4m4 0h2m3 0h1m1 0h1m1 0h8m2 0h2m3 0h1M2 22.5h4m2 0h1m1 0h1m1 0h6m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1M4 23.5h2m3 0h1m1 0h3m2 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h2M2 24.5h1m1 0h3m1 0h1m1 0h1m2 0h4m2 0h1m1 0h1m1 0h1m3 0h1m1 0h3m1 0h2M3 25.5h2m1 0h2m1 0h2m1 0h2m9 0h2m2 0h1m1 0h1m1 0h3M2 26.5h1m2 0h1m1 0h6m2 0h2m2 0h1m1 0h3m2 0h5m2 0h2M10 27.5h3m2 0h3m4 0h1m2 0h2m3 0h2m2 0h1M2 28.5h7m2 0h3m1 0h1m3 0h2m3 0h3m1 0h1m1 0h1m1 0h1m1 0h1M2 29.5h1m5 0h1m4 0h1m1 0h1m1 0h1m1 0h3m1 0h2m1 0h1m3 0h1m3 0h1M2 30.5h1m1 0h3m1 0h1m1 0h2m2 0h3m1 0h1m2 0h3m2 0h6m2 0h1M2 31.5h1m1 0h3m1 0h1m5 0h1m1 0h1m3 0h3m7 0h3M2 32.5h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h1m2 0h1m4 0h1m1 0h1m3 0h2m2 0h1M2 33.5h1m5 0h1m4 0h1m1 0h2m2 0h2m2 0h1m1 0h1m1 0h2m1 0h2m1 0h1M2 34.5h7m1 0h6m1 0h7m1 0h3m2 0h5"/>
+        </svg>
+      </div>
+      <div class="qr-url">https://lamthinghiep03121994-ai.github.io/hongtao-ip-breakdown/</div>
+      <button id="copyUrlBtn" class="btn-pill primary" type="button" style="width:100%; padding:11px 16px;">一键复制链接发微信群</button>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
 
   <script>
-    // 数据层：全部严格源自录音逐字稿 + 结构化策略延展
+    const LIVE_URL = "https://lamthinghiep03121994-ai.github.io/hongtao-ip-breakdown/";
+
+    /* ======================================================
+       1. 23 分钟语音备忘录高光时空轴数据（严格对应录音原秒数）
+       ====================================================== */
+    const TOTAL_SECONDS = 23 * 60 + 25;
+    const TIMELINE_EVENTS = [
+      {
+        time: "02:23",
+        sec: 143,
+        short: "酒店跑 5 公里被撵出",
+        speaker: "冠峰（大小王）现场爆料",
+        quote: "“昨晚大家累了一天都回酒店休息，这哥们满头大汗跑回来，干了 5 公里——不是他不跑了，是人家酒店 3 楼健身房关门撵人了！”",
+        tag: "凌晨四点晨跑老兵",
+        why: "身体管理能力 = 门店交付靠谱度。所有观众都会本能喜欢并信任极其自律的人。",
+        topicIdx: 5
+      },
+      {
+        time: "05:04",
+        sec: 304,
+        short: "真名挂门头卖砖 20 年",
+        speaker: "于洪涛（洪涛大哥）",
+        quote: "“我们是 2007 年 6 月 30 号到霸州接手的瓷砖店，直接拿我身份证大名起叫『洪涛瓷砖超市』，干到今年整整 20 年。”",
+        tag: "极致口碑洁癖",
+        why: "敢拿自己真名在县城兜底 20 年，本身就是装修业主最放心的“零跑路担保”。",
+        topicIdx: 8
+      },
+      {
+        time: "06:19",
+        sec: 379,
+        short: "奖状铺满屋 700 万播",
+        speaker: "月娇 & 洪涛大哥",
+        quote: "“刷到他家孩子从小的奖状，从一进家门铺一地一直铺到卧室——那条视频 24 万赞，播放量 700 多万！”",
+        tag: "衡水学霸老爸（700万底子）",
+        why: "平台已经用 700 万播放验证过大众对这个好家风的喜爱，这是现成的流量密码续集。",
+        topicIdx: 6
+      },
+      {
+        time: "08:33",
+        sec: 513,
+        short: "沙河被骗 1 万件黑点砖",
+        speaker: "于洪涛（洪涛大哥）",
+        quote: "“当年轻信沙河尾货拉回一万件黑点砖，同行打电话骂厂家：『老于这么实在的人你还骗他！』——东北人叫虎，这算优点吗？”",
+        tag: "眼里没坏人的“虎”大哥",
+        why: "建材水深，连进货都会因为太实在而吃亏的老板，业主反而 100% 相信他绝不会坑老百姓。",
+        topicIdx: 2
+      },
+      {
+        time: "13:11",
+        sec: 791,
+        short: "2014 年花 8 万学管理",
+        speaker: "于洪涛（洪涛大哥）",
+        quote: "“2014 年我俩就舍得掏 8 万块钱去上《管理密码》；后来课涨到 25 万跟不上趟，就停在原地好几年。今天必须重新当学生。”",
+        tag: "20年实体老兵 · 终身学习者",
+        why: "既有 20 年行业老炮的厚度，又有归零学习的谦逊，天然吸引同城企业主一路追更。",
+        topicIdx: 11
+      },
+      {
+        time: "15:47",
+        sec: 947,
+        short: "没挣钱照样带队游成都",
+        speaker: "于洪涛（洪涛大哥）",
+        quote: "“今年确实没挣着钱。你说没挣着钱，再没有点快乐，那还有啥意思呢？12 月我还是咬牙带员工去成都玩了 5 天。”",
+        tag: "没挣钱也带员工看世界",
+        why: "不吹牛、真格局。对员工大方的老板，客户天然默认他对售后和品质也绝不会抠搜。",
+        topicIdx: 0
+      },
+      {
+        time: "19:50",
+        sec: 1190,
+        short: "18 岁初恋与“预制菜”",
+        speaker: "洪涛大哥 & 花姐",
+        quote: "“我俩是隔两条街的 18 岁初恋，天天早上 4 点多洗菜做饭，跑完步回来菜凉了，她就吐槽我给她做的是『预制菜』！”",
+        tag: "18岁初恋宠妻狂魔",
+        why: "装修大多是女主人拍板！凌晨 4 点给初恋做饭的幽默宠妻大哥，女性观众好感度拉满。",
+        topicIdx: 1
+      },
+      {
+        time: "21:27",
+        sec: 1287,
+        short: "2027→2028 保住本儿",
+        speaker: "于洪涛（洪涛大哥）",
+        quote: "“马上 2027 到 2028 年了，费用减不了、销售额不增加，如同单向输出——你兜里还能不能保住这个本儿？今天来就是解这个局！”",
+        tag: "80后实体老板真实共鸣",
+        why: "直面全网实体老板最痛的一根神经，一句话就能把全行业同频老板变成铁杆追剧粉。",
+        topicIdx: 3
+      }
+    ];
+
+    /* ======================================================
+       2. 全息标签图谱数据
+       ====================================================== */
     const TAG_CLUSTERS = [
       {
         group: "外在反差与自律",
@@ -1645,9 +2488,19 @@
       }
     ];
 
+    /* ======================================================
+       3. 16 条爆款选题库（每条新增 iPhone 竖屏封面/热评/互动数据）
+       ====================================================== */
     const TOPICS = [
       {
         cat: "老板格局",
+        tone: "warm",
+        coverKicker: "实体老板真心话",
+        coverBig: "今年一分没挣，我还是带全店去了成都",
+        likes: "18.6w",
+        comments: "1.2w",
+        hotUser: "@霸州小李装修",
+        hotComment: "老板还招人吗？冲这份格局，下个月新房贴砖直接找你买！",
         title: "今年卖砖真没挣到钱，但我还是咬牙带员工去成都玩了 5 天",
         hook: "“说句良心话，今年我们店里确实一分钱没挣着。但我上个月还是花了大几万，带全店员工去成都玩了 5 天。”",
         structure: "反直觉开场（坦言没挣钱）→ 拆解怎么磨了老板娘好几个月才批下来 → 穿插员工拍的熊猫基地/宽窄巷子笑脸 → 金句收尾（总得有一两件事让你不白过这一年）。",
@@ -1655,6 +2508,13 @@
       },
       {
         cat: "夫妻宠妻",
+        tone: "rose",
+        coverKicker: "18岁初恋日常",
+        coverBig: "凌晨4点给媳妇做早饭，反被吐槽预制菜？",
+        likes: "31.4w",
+        comments: "2.8w",
+        hotUser: "@廊坊暖暖妈",
+        hotComment: "别人家老公凌晨4点做预制菜，我老公凌晨4点还在打呼噜😂",
         title: "每天凌晨 4 点给初恋媳妇做早饭，却被她吐槽吃的是“预制菜”？",
         hook: "“我俩结婚二十多年，我媳妇从来没做过一顿饭，结果昨天她居然说我给她做的是预制菜！”",
         structure: "制造悬念（大男人的委屈）→ 还原真相（每天 4 点起来洗菜做好，跑完 5 公里回来菜微凉）→ 花姐入镜真实补刀 → 亮出“隔两条街的 18 岁初恋”高甜背景。",
@@ -1662,6 +2522,13 @@
       },
       {
         cat: "专业信任",
+        tone: "green",
+        coverKicker: "卖砖20年避坑",
+        coverBig: "被骗1万件黑点砖！同行骂我这老头太虎",
+        likes: "12.9w",
+        comments: "6840",
+        hotUser: "@老王聊装修",
+        hotComment: "敢把被骗的事儿讲出来的老板才实在，手机灯照黑点这招太实用了！",
         title: "干了 20 年瓷砖还被骗 1 万件黑点砖？同行都笑我这东北老头太“虎”",
         hook: "“我干了 20 年瓷砖，居然被人坑过两车整整 1 万件尾货砖，同行打电话骂厂家：老于这么实在的人你也骗！”",
         structure: "自曝沙河尾货 16 元捡漏踩坑记 → 讲清楚当时为什么上当（眼里全是好人、没验货）→ 话锋一转掏出两块砖现场教业主：怎么 10 秒看懂黑点砖、优等品和尾货区别。",
@@ -1669,6 +2536,13 @@
       },
       {
         cat: "转型共鸣",
+        tone: "dark",
+        coverKicker: "80后实体老板",
+        coverBig: "2027到2028，兜里还能保住这个本儿吗？",
+        likes: "24.1w",
+        comments: "9320",
+        hotUser: "@石家庄五金老陈",
+        hotComment: "听破防了大哥…费用减不了真是单向输出，一起重新当小学生破局！",
         title: "2027 到 2028，80 后实体老板最怕的不是累，是兜里保不住这个本儿",
         hook: "“干了 20 年瓷砖，今天我坐在这儿跟大家掏心窝子：销售额上不去、费用又减不了，就像单向输出没有进项。”",
         structure: "直击实体老板共鸣（20 年固有思维的无力感）→ 算一笔扎心的现实账（明年兜里还能不能保住本）→ 亮出态度：出了门都是老板，今天放空当小学生，认真听、回去干！",
@@ -1676,6 +2550,13 @@
       },
       {
         cat: "夫妻宠妻",
+        tone: "rose",
+        coverKicker: "老板娘审批攻略",
+        coverBig: "磨了俩月！看我怎么“逼宫”媳妇批旅游",
+        likes: "15.2w",
+        comments: "8410",
+        hotUser: "@东北大碴子味",
+        hotComment: "连夜把机票民宿租车全订死让老板娘没法反悔，大哥你是懂兵法的哈哈哈",
         title: "怎么才能让当家的老板娘批旅游经费？这招“饭局逼宫法”我用了两个月",
         hook: "“十月份我就提带员工去成都，我媳妇一句‘心情不好别提’给我堵回来了，看我怎么曲线救国把事办成的！”",
         structure: "洪涛得意复盘：先看机票隔三差五念叨涨价 → 趁厂家业务员来培训吃饭起哄 → 老板娘抹不开面子刚点头，连夜把机票民宿租车全订死让她没法反悔！→ 花姐在旁边白眼金句：“他坚持的事总能惦记到手”。",
@@ -1683,6 +2564,13 @@
       },
       {
         cat: "反差人设",
+        tone: "blue",
+        coverKicker: "50岁自律老兵",
+        coverBig: "全班累瘫，他半夜跑5公里直到被撵出来",
+        likes: "9.8w",
+        comments: "4120",
+        hotUser: "@健身打卡阿飞",
+        hotComment: "不是他不想跑了，是健身房关门撵人了😂 这精气神绝了！",
         title: "全班上课累瘫回酒店，这个 50 来岁卖砖老板半夜跑了 5 公里直到被赶出来",
         hook: "“不是我不想跑了，是人家酒店 3 楼健身房关门撵人了！”",
         structure: "晚上满头大汗走出健身房第一视角 → 回溯 2018 年起的晨跑习惯（冠峰还没起我就带着老三跑回来了）→ 升华：卖砖跟跑步一样，拼的不是一阵猛冲，是 20 年天天都在场。",
@@ -1690,6 +2578,13 @@
       },
       {
         cat: "反差人设",
+        tone: "blue",
+        coverKicker: "700万爆款后续",
+        coverBig: "奖状铺满屋的学霸老大，今年考研了！",
+        likes: "42.0w",
+        comments: "1.9w",
+        hotUser: "@衡水家长圈",
+        hotComment: "原来那条700万播放的奖状视频是你家！父母恩爱又自律，孩子肯定错不了！",
         title: "700 万播放的奖状视频之后：一个卖瓷砖的东北老爸，怎么带出衡水学霸？",
         hook: "“好多人刷到过我家里奖状从大门口铺到卧室那条视频，700 多万播放！今天跟大家汇报下老大的最新近况。”",
         structure: "回放 24 万赞原视频 3 秒切片 → 更新老大南方医科大临床医学大五、刚考完研的近况 → 分享普通生意人家庭的笨办法：父母不吵架、早起自律、孝顺老人，孩子自然跟着学。",
@@ -1697,6 +2592,13 @@
       },
       {
         cat: "老板格局",
+        tone: "warm",
+        coverKicker: "员工旅游账单",
+        coverBig: "3趟三亚2趟哈尔滨，凭啥老员工都不走？",
+        likes: "14.3w",
+        comments: "5290",
+        hotUser: "@打工人阿强",
+        hotComment: "还去哈尔滨玩了一个多月？！这种神仙老板能不能全国巡演一下！",
         title: "3 趟三亚、2 趟哈尔滨、1 趟云南、1 趟成都：我没挣大钱，但员工跟我很开心",
         hook: "“有人问我：你们瓷砖店规模也不是最大，凭啥老员工干了这么多年都不走？”",
         structure: "报菜名式盘点 2019–2026 员工旅游账单（甚至去哈尔滨玩了一个多月）→ 晒员工这次在成都拍的比老板还牛的大片 → 点题：人生总得有几件能回忆的事，老板对员工好，员工才会对客户好。",
@@ -1704,6 +2606,13 @@
       },
       {
         cat: "专业信任",
+        tone: "green",
+        coverKicker: "霸州20年老店",
+        coverBig: "拿身份证真名挂门头，断了自己坑人后路",
+        likes: "8.7w",
+        comments: "2910",
+        hotUser: "@霸州新房业主",
+        hotComment: "路过你家门头好多次了！敢拿真名干20年的店，周末带媳妇过去选砖！",
         title: "2007 年我敢拿自己真名起店名「洪涛瓷砖超市」，就是断了自己坑人的后路",
         hook: "“2007 年 6 月 30 号我到霸州接手这家店，没起什么洋气英文名，直接把身份证上三个字挂门头上了。”",
         structure: "门头实拍拉近 → 讲透为什么敢用真名做 20 年（我们两口子有口碑洁癖，亲戚同行都得说好）→ 告诉霸州装修业主：选砖别光看花哨广告，看这个老板敢不敢拿名字在当地兜底 20 年。",
@@ -1711,6 +2620,13 @@
       },
       {
         cat: "夫妻宠妻",
+        tone: "rose",
+        coverKicker: "朋友圈挨骂事件",
+        coverBig: "男哥们把我屏蔽了：一发圈回家就挨媳妇骂",
+        likes: "21.5w",
+        comments: "1.4w",
+        hotUser: "@已婚男士代表",
+        hotComment: "大哥求你发朋友圈分组屏蔽一下男同胞吧，刚刷到我媳妇已经在旁边叹气了！",
         title: "男朋友们都不敢看我朋友圈？怕回家被媳妇拿我当反面教材",
         hook: "“我好几个哥们都把我朋友圈屏蔽了，说老于你别发了，你一发我回家就得挨媳妇骂！”",
         structure: "复述花姐吐槽的真实趣事 → 展示洪涛平时的日常细节（下班直接钻厨房、媳妇负责换衣服收拾屋）→ 幽默反转：宠媳妇不是怕老婆，是家里和气了，生意才顺当。",
@@ -1718,6 +2634,13 @@
       },
       {
         cat: "老板格局",
+        tone: "warm",
+        coverKicker: "16年同行情谊",
+        coverBig: "借50万不打欠条！谁说卖砖同行是冤家？",
+        likes: "16.8w",
+        comments: "6120",
+        hotUser: "@建材老友记",
+        hotComment: "16年生意零合作还能借50万不打条，这才是真正的人品硬通货！",
         title: "同行真是冤家吗？我跟这位卖砖哥们认识 16 年，借 50 万连欠条都不用打",
         hook: "“都说同行是冤家，但我和冠峰认识 16 年，生意上一分钱合作没有，急用钱拿三五十万连条都不用打。”",
         structure: "爆料冠峰早年开大车起步 → 讲述每隔几个月互相串门、毫无保留教管理和短视频的真情 → 点出格局：一路人一条心，把行业做干净，大家都有饭吃。",
@@ -1725,6 +2648,13 @@
       },
       {
         cat: "转型共鸣",
+        tone: "dark",
+        coverKicker: "终身学习老兵",
+        coverBig: "2014花8万上课，12年后我又坐回了教室",
+        likes: "11.2w",
+        comments: "3850",
+        hotUser: "@实体转型日记",
+        hotComment: "2014年就敢花8万学习，大哥这认知早就赢在起跑线了，加油！",
         title: "2014 年花 8 万块钱学管理，12 年后花时间学短视频：实体老板最怕停在原地",
         hook: "“2014 年那会儿，我俩就敢掏 8 万块钱去上课学管理；后来课涨到 25 万跟不上了，我就停在原地好几年。”",
         structure: "回顾 2014 年《管理密码》的学习劲头 → 反思这几年停滞的代价（固有思维困住了自己）→ 展示今天重新归零的笔记与执行动作：不是时代抛弃老兵，是老兵不敢重新当学生。",
@@ -1732,6 +2662,13 @@
       },
       {
         cat: "专业信任",
+        tone: "green",
+        coverKicker: "账号焕新宣言",
+        coverBig: "以前拍砖全拍反了！3句大实话用在霸州店",
+        likes: "7.6w",
+        comments: "2180",
+        hotUser: "@廊坊准备装修",
+        hotComment: "确实！以前看砖头冷冰冰的，认识洪涛大哥之后才敢放心进店问价！",
         title: "为什么大小王能把瓷砖拍爆？我在现场偷师回来的 3 句大实话，直接用在霸州店里",
         hook: "“来上了两天课，我发现以前我拍短视频全拍反了——光顾着拍砖有多亮，忘了让你们认识卖砖的这个人！”",
         structure: "复盘“为什么要把自己的真表现出来” → 现场承诺接下来账号怎么改（不唱衰、不套路、透明报价、真实交付）→ 邀请本地正要装修的业主在评论区出题。",
@@ -1739,6 +2676,13 @@
       },
       {
         cat: "专业信任",
+        tone: "green",
+        coverKicker: "10秒选砖干货",
+        coverBig: "同样800×800，为啥有卖16块也有卖80块？",
+        likes: "19.4w",
+        comments: "7450",
+        hotUser: "@装修避坑收藏夹",
+        hotComment: "先收藏了！准备买750×1500柔光砖，大哥能拍一期怎么挑不渗污的吗？",
         title: "同样 800×800 的砖，为啥有卖 16 块的也有卖 80 块的？20 年老兵给你掰开揉碎讲",
         hook: "“别再问我某块砖为啥别人卖那么便宜了，当年我吃过 16 块钱尾货的亏，今天拿真砖给你对比看。”",
         structure: "延续“沙河黑点砖”记忆点 → 用最朴素的东北大白话拆解胚体、平整度、黑点、优等品与处理砖的区别 → 给出不坑人的预算区间建议。",
@@ -1746,6 +2690,13 @@
       },
       {
         cat: "反差人设",
+        tone: "blue",
+        coverKicker: "花姐神补刀名场面",
+        coverBig: "全屋夸我20分钟，媳妇一句话给我整破防",
+        likes: "26.8w",
+        comments: "1.6w",
+        hotUser: "@爱看夫妻斗嘴",
+        hotComment: "嘴上说没感觉他疼过，下一句“结婚我没做过一顿饭”，嫂子这是凡尔赛天花板！",
         title: "老板娘眼里的我 vs 朋友眼里的我：现场被夸了 20 分钟，嫂子一句话给我整破防了",
         hook: "“全屋子人夸了我 20 分钟自律、孝顺、宠媳妇，结果主持人问我媳妇疼几分，她来了句：我没感觉他疼过！”",
         structure: "直接切入课堂现场互夸与花姐神补刀 → 接着放花姐下一秒说“结婚我没做过一顿饭”的真香现场 → 反差拉满，幽默收尾。",
@@ -1753,6 +2704,13 @@
       },
       {
         cat: "转型共鸣",
+        tone: "dark",
+        coverKicker: "置顶品牌宣言",
+        coverBig: "实诚是优点还是缺点？我决定把笨干到底",
+        likes: "33.5w",
+        comments: "1.5w",
+        hotUser: "@霸州老乡加油",
+        hotComment: "精明人赚快钱，实诚人留一辈子老客！洪涛大哥祝你2027越来越顺！",
         title: "实诚到底是优点还是缺点？干了 20 年实体，我还是决定把“实诚”干到底",
         hook: "“好多人说我太实诚、有点虎，做生意太吃亏。我琢磨了一宿：人性没有完美的，但我宁可守着这份笨。”",
         structure: "回应录音里的灵魂拷问（实诚既是优点也是缺点）→ 算一笔长期账：精明人赚快钱，实诚人留老客、攒 16 年生死之交 → 告诉观众：只要你在霸州买砖，我于洪涛一直都在。",
@@ -1760,12 +2718,14 @@
       }
     ];
 
+    /* ======================================================
+       4. Apple Music 歌词聚焦式金句剧场数据
+       ====================================================== */
     const QUOTES = [
       {
         text: "“我们为什么要做短视频？实际上我们是要把自己的『真』，表现出来给镜头前的每一个人。”",
         speaker: "大小王现场点题 · 核心战略",
-        use: "置顶宣言 / 课程核心金句",
-        featured: true
+        use: "置顶宣言 / 课程核心金句"
       },
       {
         text: "“今年确实没挣着钱。你说没挣着钱，再没有点快乐，那还有啥意思呢？”",
@@ -1809,21 +2769,185 @@
       }
     ];
 
-    // 渲染标签工作台
+    /* ======================================================
+       5. 缺点炼金术 3D 翻牌数据
+       ====================================================== */
+    const ALCHEMY_CARDS = [
+      {
+        weakTag: "减分项 01 · 业绩坦白",
+        weakTitle: "今年确实没挣到钱",
+        weakFear: "很多老板担心说出来丢人、显得店里没实力、客户不敢下单。",
+        assetTitle: "极度稀缺的“反吹牛真实感” + 顶级老板格局",
+        assetLine: "“今年确实没挣钱，但我还是咬牙带员工去了成都——利润薄了，人情不能薄。”"
+      },
+      {
+        weakTag: "减分项 02 · 踩坑囧事",
+        weakTitle: "太“虎”，被骗 1 万件黑点尾货砖",
+        weakFear: "觉得老板显得不够精明，被人坑过两车砖讲出去很尴尬。",
+        assetTitle: "建材行业最硬核的“老实人防骗背书”",
+        assetLine: "“同行都笑我眼里没坏人，连进货都被坑过——所以我绝对不会拿次品坑你们装修的钱。”"
+      },
+      {
+        weakTag: "减分项 03 · 转型迷茫",
+        weakTitle: "干了 20 年固有思维，很迷茫无力",
+        weakFear: "害怕在同行和老客户面前暴露焦虑，显得不够“成功”。",
+        assetTitle: "养成系“80后老兵二次创业”追剧粘性",
+        assetLine: "“开了 20 年瓷砖店，今天坐进教室当小学生。大家监督我，看今年能不能把局解开！”"
+      },
+      {
+        weakTag: "减分项 04 · 生活吐槽",
+        weakTitle: "做饭凉了被媳妇吐槽“预制菜”",
+        weakFear: "担心家常琐碎太接地气，看起来没有传统大老板架子。",
+        assetTitle: "自带喜感的“宠妻好大哥”超级记忆锤",
+        assetLine: "不需要端着老板架子！一个凌晨四点给初恋做“预制菜”的实在大哥，客户进店第一眼就想找他聊。"
+      }
+    ];
+
+    /* ======================================================
+       通用工具：Toast & 复制
+       ====================================================== */
+    let toastTimer = null;
+    const toastEl = document.getElementById("toast");
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
+    }
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+      } else {
+        fallbackCopy(text, msg);
+      }
+    }
+    function fallbackCopy(text, msg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast(msg); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    /* ======================================================
+       渲染升级一：23 分钟 iOS 语音备忘录声波时空轴
+       ====================================================== */
+    const vmBarsEl = document.getElementById("vmBars");
+    const vmPlayheadEl = document.getElementById("vmPlayhead");
+    const vmClockEl = document.getElementById("vmClock");
+    const vmMarkersEl = document.getElementById("vmMarkers");
+    const vmChainEl = document.getElementById("vmChain");
+
+    const BAR_COUNT = 84;
+    const barEls = [];
+    for (let i = 0; i < BAR_COUNT; i++) {
+      const bar = document.createElement("span");
+      bar.className = "vm-bar";
+      // 确定性拟真声波轮廓
+      const wave = 24 + Math.round(
+        Math.abs(Math.sin(i * 0.43) * 32 + Math.cos(i * 0.19) * 18 + Math.sin(i * 1.13) * 14)
+      );
+      bar.style.height = Math.min(72, Math.max(12, wave)) + "px";
+      vmBarsEl.appendChild(bar);
+      barEls.push(bar);
+    }
+
+    let currentVmIdx = 0;
+
+    function renderVmMarkers() {
+      vmMarkersEl.innerHTML = "";
+      TIMELINE_EVENTS.forEach((ev, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "vm-marker-btn" + (idx === currentVmIdx ? " active" : "");
+        btn.setAttribute("role", "tab");
+        btn.setAttribute("aria-selected", String(idx === currentVmIdx));
+        btn.innerHTML = `<span class="vm-m-time">${ev.time}</span><span class="vm-m-label">${ev.short}</span>`;
+        btn.addEventListener("click", () => selectVmEvent(idx));
+        vmMarkersEl.appendChild(btn);
+      });
+    }
+
+    function selectVmEvent(idx) {
+      currentVmIdx = (idx + TIMELINE_EVENTS.length) % TIMELINE_EVENTS.length;
+      const ev = TIMELINE_EVENTS[currentVmIdx];
+      const ratio = Math.min(0.97, Math.max(0.03, ev.sec / TOTAL_SECONDS));
+      vmPlayheadEl.style.left = (ratio * 100).toFixed(2) + "%";
+      vmClockEl.textContent = ev.time;
+
+      const activeBarIdx = Math.round(ratio * (BAR_COUNT - 1));
+      barEls.forEach((b, bi) => {
+        b.classList.toggle("passed", bi <= activeBarIdx);
+        b.classList.toggle("hot", Math.abs(bi - activeBarIdx) <= 2);
+      });
+
+      Array.from(vmMarkersEl.children).forEach((btn, bi) => {
+        const isAct = bi === currentVmIdx;
+        btn.classList.toggle("active", isAct);
+        btn.setAttribute("aria-selected", String(isAct));
+      });
+
+      const linkedTopic = TOPICS[ev.topicIdx];
+      vmChainEl.innerHTML = `
+        <div class="vm-stage-card">
+          <div>
+            <div class="vm-step-tag"><span>① 现场原声原话</span><strong>${ev.time}</strong></div>
+            <p class="vm-quote-main" style="margin-top:10px;">${ev.quote}</p>
+          </div>
+          <div style="font-size:12.5px; color:var(--ink-on-dark-muted);">${ev.speaker}</div>
+        </div>
+        <div class="vm-arrow" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </div>
+        <div class="vm-stage-card">
+          <div>
+            <div class="vm-step-tag"><span>② 1 秒挖出稀缺标签</span></div>
+            <div class="vm-tag-pill" style="margin-top:12px;">${ev.tag}</div>
+          </div>
+          <p class="vm-tag-why">${ev.why}</p>
+        </div>
+        <div class="vm-arrow" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </div>
+        <div class="vm-stage-card is-topic">
+          <div>
+            <div class="vm-step-tag"><span>③ 瞬间裂变爆款选题</span><span style="color:#8cc8ff;">${linkedTopic.cat}</span></div>
+            <div class="vm-topic-title" style="margin-top:10px;">${linkedTopic.title}</div>
+          </div>
+          <div class="vm-topic-actions">
+            <button type="button" class="btn-pill primary" id="jumpToTopicBtn">查看完整脚本 &amp; iPhone 预览</button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("jumpToTopicBtn").addEventListener("click", () => {
+        jumpToTopic(ev.topicIdx);
+      });
+    }
+
+    renderVmMarkers();
+    selectVmEvent(0);
+    document.getElementById("vmPrevBtn").addEventListener("click", () => selectVmEvent(currentVmIdx - 1));
+    document.getElementById("vmNextBtn").addEventListener("click", () => selectVmEvent(currentVmIdx + 1));
+
+    /* ======================================================
+       渲染板块一：全息标签工作台
+       ====================================================== */
     const tagGroupsEl = document.getElementById("tagGroups");
     const insGroup = document.getElementById("insGroup");
     const insTitle = document.getElementById("insTitle");
     const insEvidence = document.getElementById("insEvidence");
     const insTrust = document.getElementById("insTrust");
     const insTip = document.getElementById("insTip");
-
     let activeChipBtn = null;
 
     function selectTag(groupName, item, btn) {
       if (activeChipBtn) activeChipBtn.classList.remove("active");
       btn.classList.add("active");
       activeChipBtn = btn;
-
       insGroup.textContent = groupName;
       insTitle.textContent = item.label;
       insEvidence.textContent = item.evidence;
@@ -1849,49 +2973,65 @@
         btn.textContent = item.label;
         btn.addEventListener("click", () => selectTag(cluster.group, item, btn));
         list.appendChild(btn);
-        if (cIdx === 0 && iIdx === 0) {
-          selectTag(cluster.group, item, btn);
-        }
+        if (cIdx === 0 && iIdx === 0) selectTag(cluster.group, item, btn);
       });
       tagGroupsEl.appendChild(box);
     });
 
-    // 渲染选题筛选与手风琴列表
+    /* ======================================================
+       渲染板块三：iOS 原生分段滑块 + 16 条选题（含 iPhone 实景预览）
+       ====================================================== */
     const categories = ["全部选题", "反差人设", "夫妻宠妻", "老板格局", "专业信任", "转型共鸣"];
     let currentCat = "全部选题";
     let allExpanded = false;
 
     const filterBar = document.getElementById("topicFilters");
+    const segmentThumb = document.getElementById("segmentThumb");
     const topicList = document.getElementById("topicList");
     const expandAllBtn = document.getElementById("expandAllBtn");
+    const segButtons = [];
 
-    function renderFilters() {
-      filterBar.innerHTML = "";
-      categories.forEach(cat => {
-        const count = cat === "全部选题" ? TOPICS.length : TOPICS.filter(t => t.cat === cat).length;
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "filter-btn" + (cat === currentCat ? " active" : "");
-        btn.textContent = `${cat} (${count})`;
-        btn.addEventListener("click", () => {
-          currentCat = cat;
-          renderFilters();
-          renderTopics();
-        });
-        filterBar.appendChild(btn);
-      });
+    function positionSegmentThumb() {
+      const activeBtn = segButtons.find(b => b.dataset.cat === currentCat);
+      if (!activeBtn) return;
+      segmentThumb.style.width = activeBtn.offsetWidth + "px";
+      segmentThumb.style.transform = `translateX(${activeBtn.offsetLeft - 4}px)`;
     }
 
-    function renderTopics() {
-      const filtered = currentCat === "全部选题" ? TOPICS : TOPICS.filter(t => t.cat === currentCat);
+    categories.forEach(cat => {
+      const count = cat === "全部选题" ? TOPICS.length : TOPICS.filter(t => t.cat === cat).length;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "ios-seg-btn" + (cat === currentCat ? " active" : "");
+      btn.dataset.cat = cat;
+      btn.textContent = `${cat} (${count})`;
+      btn.addEventListener("click", () => {
+        currentCat = cat;
+        segButtons.forEach(b => b.classList.toggle("active", b.dataset.cat === currentCat));
+        positionSegmentThumb();
+        renderTopics();
+      });
+      filterBar.appendChild(btn);
+      segButtons.push(btn);
+    });
+    window.addEventListener("resize", positionSegmentThumb);
+    requestAnimationFrame(positionSegmentThumb);
+
+    function renderTopics(forceOpenTopicIdx = -1) {
+      const filtered = currentCat === "全部选题"
+        ? TOPICS.map((t, i) => ({ ...t, origIdx: i }))
+        : TOPICS.map((t, i) => ({ ...t, origIdx: i })).filter(t => t.cat === currentCat);
+
       topicList.innerHTML = "";
       filtered.forEach((t, idx) => {
+        const shouldOpen = allExpanded || (forceOpenTopicIdx >= 0 ? t.origIdx === forceOpenTopicIdx : (idx === 0 && currentCat === "全部选题"));
         const item = document.createElement("article");
-        item.className = "topic-item" + ((allExpanded || (idx === 0 && currentCat === "全部选题")) ? " open" : "");
+        item.className = "topic-item" + (shouldOpen ? " open" : "");
+        item.dataset.topicIdx = String(t.origIdx);
         const copyPayload = `【${t.cat}】${t.title}\n黄金3秒开头：${t.hook}\n内容结构：${t.structure}\n拍摄建议：${t.shoot}`;
 
         item.innerHTML = `
-          <button class="topic-trigger" type="button" aria-expanded="${item.classList.contains("open")}">
+          <button class="topic-trigger" type="button" aria-expanded="${shouldOpen}">
             <span class="topic-cat" data-cat="${t.cat}">${t.cat}</span>
             <span class="topic-title">${t.title}</span>
             <span class="topic-chevron" aria-hidden="true">
@@ -1899,26 +3039,71 @@
             </span>
           </button>
           <div class="topic-body">
-            <div class="topic-detail-grid">
-              <div class="detail-cell">
-                <h4>黄金 3 秒开头</h4>
-                <p>${t.hook}</p>
+            <div class="topic-split">
+              <div class="topic-script-stack">
+                <div class="detail-cell">
+                  <h4>黄金 3 秒开头（直接照着念）</h4>
+                  <p>${t.hook}</p>
+                </div>
+                <div class="detail-cell">
+                  <h4>叙事与情绪结构</h4>
+                  <p>${t.structure}</p>
+                </div>
+                <div class="detail-cell">
+                  <h4>拍摄画面与互动钩子</h4>
+                  <p>${t.shoot}</p>
+                </div>
+                <div class="topic-footer">
+                  <span class="topic-hook-note">素材来源：2026-12-29 现场拆解录音真实片段</span>
+                  <button class="copy-mini" type="button">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    复制这条脚本
+                  </button>
+                </div>
               </div>
-              <div class="detail-cell">
-                <h4>叙事与情绪结构</h4>
-                <p>${t.structure}</p>
+
+              <!-- iPhone 抖音竖屏实景模拟框 -->
+              <div class="iphone-frame" aria-label="iPhone 竖屏成片预览">
+                <div class="iphone-screen" data-tone="${t.tone}">
+                  <div>
+                    <div class="iphone-island" aria-hidden="true"></div>
+                    <div class="iphone-top-bar">
+                      <span>霸州同城</span>
+                      <span class="iphone-live-pill">抖音实景预览</span>
+                    </div>
+                    <div class="iphone-cover-title">
+                      <span class="iphone-cover-kicker">${t.coverKicker}</span>
+                      <div class="iphone-cover-big">${t.coverBig}</div>
+                    </div>
+                  </div>
+
+                  <div class="iphone-rail" aria-hidden="true">
+                    <div class="iphone-avatar">洪</div>
+                    <div class="iphone-rail-item">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="#ff3b5c"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                      <span class="tabular">${t.likes}</span>
+                    </div>
+                    <div class="iphone-rail-item">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="#ffffff"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                      <span class="tabular">${t.comments}</span>
+                    </div>
+                  </div>
+
+                  <div class="iphone-bottom">
+                    <div class="iphone-sub-box">
+                      <div class="iphone-sub-label">前 3 秒口播字幕</div>
+                      <div class="iphone-sub-text">${t.hook}</div>
+                    </div>
+                    <div class="iphone-comment">
+                      <strong>${t.hotUser}</strong>${t.hotComment}
+                    </div>
+                    <div class="iphone-author">
+                      <span>@洪涛瓷砖超市</span>
+                      <span>#霸州装修 #实体老板</span>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div class="detail-cell">
-                <h4>拍摄画面与互动钩子</h4>
-                <p>${t.shoot}</p>
-              </div>
-            </div>
-            <div class="topic-footer">
-              <span class="topic-hook-note">素材来源：2026-12-29 现场拆解录音真实片段</span>
-              <button class="copy-mini" type="button">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                复制这条脚本
-              </button>
             </div>
           </div>
         `;
@@ -1938,71 +3123,395 @@
       });
     }
 
+    function jumpToTopic(origIdx) {
+      currentCat = "全部选题";
+      segButtons.forEach(b => b.classList.toggle("active", b.dataset.cat === currentCat));
+      positionSegmentThumb();
+      renderTopics(origIdx);
+      const target = topicList.querySelector(`[data-topic-idx="${origIdx}"]`);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+        target.classList.add("flash-highlight");
+        setTimeout(() => target.classList.remove("flash-highlight"), 1600);
+      }
+    }
+
     expandAllBtn.addEventListener("click", () => {
       allExpanded = !allExpanded;
       expandAllBtn.textContent = allExpanded ? "收起全部脚本" : "展开全部脚本";
       expandAllBtn.classList.toggle("is-active", allExpanded);
       renderTopics();
     });
-
-    renderFilters();
     renderTopics();
 
-    // 渲染金句墙
-    const quotesGrid = document.getElementById("quotesGrid");
-    QUOTES.forEach(q => {
-      const card = document.createElement("article");
-      card.className = "quote-card" + (q.featured ? " featured" : "");
-      card.innerHTML = `
-        <blockquote class="quote-text">${q.text}</blockquote>
-        <div class="quote-meta">
+    /* ======================================================
+       渲染升级二 A：Apple Music 歌词聚焦式金句剧场
+       ====================================================== */
+    const lyricsStageEl = document.getElementById("lyricsStage");
+    let activeLyricIdx = 0;
+    let lyricAutoTimer = null;
+    const lyricEls = [];
+
+    QUOTES.forEach((q, idx) => {
+      const row = document.createElement("div");
+      row.className = "lyric-line";
+      row.setAttribute("role", "button");
+      row.setAttribute("tabindex", "0");
+      row.innerHTML = `
+        <div class="lyric-text">${q.text}</div>
+        <div class="lyric-meta">
           <div>
-            <span class="quote-source">${q.speaker}</span>
-            <span class="quote-use" style="margin-left:8px;">${q.use}</span>
+            <span class="lyric-speaker">${q.speaker}</span>
+            <span class="lyric-use">${q.use}</span>
           </div>
-          <button class="copy-mini" type="button">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-            复制金句
-          </button>
+          <button class="btn-pill on-dark lyric-copy-btn" type="button">复制这句金句</button>
         </div>
       `;
-      card.querySelector(".copy-mini").addEventListener("click", () => {
+      row.addEventListener("click", (e) => {
+        if (e.target.closest(".lyric-copy-btn")) return;
+        setActiveLyric(idx);
+      });
+      row.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          setActiveLyric(idx);
+        }
+      });
+      row.querySelector(".lyric-copy-btn").addEventListener("click", (e) => {
+        e.stopPropagation();
         copyText(q.text.replace(/^“|”$/g, ""), "已复制原声金句");
       });
-      quotesGrid.appendChild(card);
+      lyricsStageEl.appendChild(row);
+      lyricEls.push(row);
     });
 
-    // 复制功能 + 苹果风格轻提示
-    let toastTimer = null;
-    const toastEl = document.getElementById("toast");
-
-    function showToast(msg) {
-      toastEl.textContent = msg;
-      toastEl.classList.add("show");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1900);
+    function setActiveLyric(idx) {
+      activeLyricIdx = (idx + QUOTES.length) % QUOTES.length;
+      lyricEls.forEach((el, i) => {
+        el.classList.toggle("active", i === activeLyricIdx);
+        el.classList.toggle("near", Math.abs(i - activeLyricIdx) === 1);
+      });
     }
+    setActiveLyric(0);
 
-    function copyText(text, msg) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+    document.getElementById("lyricPrev").addEventListener("click", () => setActiveLyric(activeLyricIdx - 1));
+    document.getElementById("lyricNext").addEventListener("click", () => setActiveLyric(activeLyricIdx + 1));
+
+    const lyricAutoBtn = document.getElementById("lyricAuto");
+    lyricAutoBtn.addEventListener("click", () => {
+      if (lyricAutoTimer) {
+        clearInterval(lyricAutoTimer);
+        lyricAutoTimer = null;
+        lyricAutoBtn.textContent = "自动领读";
+        lyricAutoBtn.classList.remove("primary");
       } else {
-        fallbackCopy(text, msg);
+        lyricAutoBtn.textContent = "停止领读";
+        lyricAutoBtn.classList.add("primary");
+        lyricAutoTimer = setInterval(() => setActiveLyric(activeLyricIdx + 1), 3600);
       }
+    });
+
+    /* ======================================================
+       渲染升级二 B：缺点炼金术 3D 弹簧翻牌
+       ====================================================== */
+    const flipGridEl = document.getElementById("flipGrid");
+    const flipCardEls = [];
+
+    ALCHEMY_CARDS.forEach((c) => {
+      const card = document.createElement("div");
+      card.className = "flip-card";
+      card.setAttribute("role", "button");
+      card.setAttribute("tabindex", "0");
+      card.setAttribute("aria-pressed", "false");
+      card.innerHTML = `
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <div>
+              <span class="flip-front-tag">${c.weakTag}</span>
+              <h3 class="flip-weak-title">${c.weakTitle}</h3>
+              <p class="flip-weak-fear">${c.weakFear}</p>
+            </div>
+            <div class="flip-hint">
+              <span>点击翻牌 · 揭晓流量王炸</span>
+              <span>↻</span>
+            </div>
+          </div>
+          <div class="flip-face flip-back">
+            <div>
+              <span class="flip-back-tag">✦ 转化后的顶级信任资产</span>
+              <h3 class="flip-asset-title">${c.assetTitle}</h3>
+              <p class="flip-asset-line">${c.assetLine}</p>
+            </div>
+            <div class="flip-back-foot">
+              <span>再次点击可翻回悬念面</span>
+              <button type="button" class="btn-pill on-dark flip-copy-btn">复制话术</button>
+            </div>
+          </div>
+        </div>
+      `;
+      const toggle = () => {
+        const f = card.classList.toggle("flipped");
+        card.setAttribute("aria-pressed", String(f));
+      };
+      card.addEventListener("click", (e) => {
+        if (e.target.closest(".flip-copy-btn")) return;
+        toggle();
+      });
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          toggle();
+        }
+      });
+      card.querySelector(".flip-copy-btn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        copyText(c.assetLine.replace(/^“|”$/g, ""), "已复制转化口播话术");
+      });
+      flipGridEl.appendChild(card);
+      flipCardEls.push(card);
+    });
+
+    const flipAllBtn = document.getElementById("flipAllBtn");
+    let allFlipped = false;
+    flipAllBtn.addEventListener("click", () => {
+      allFlipped = !allFlipped;
+      flipCardEls.forEach(c => {
+        c.classList.toggle("flipped", allFlipped);
+        c.setAttribute("aria-pressed", String(allFlipped));
+      });
+      flipAllBtn.textContent = allFlipped ? "全部盖回悬念" : "全部翻开揭晓";
+      flipAllBtn.classList.toggle("is-active", allFlipped);
+    });
+
+    /* ======================================================
+       渲染升级四：30 秒生成我的苹果风 IP 名片（高清 Canvas 出图器）
+       ====================================================== */
+    const canvas = document.getElementById("ipCanvas");
+    const ctx = canvas.getContext("2d");
+    const ipCardImg = document.getElementById("ipCardImg");
+    const inpName = document.getElementById("inpName");
+    const inpHabit = document.getElementById("inpHabit");
+    const inpLoss = document.getElementById("inpLoss");
+    const inpTruth = document.getElementById("inpTruth");
+    let cardSkin = "dark";
+
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
     }
 
-    function fallbackCopy(text, msg) {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand("copy"); showToast(msg); } catch (e) {}
-      document.body.removeChild(ta);
+    function wrapLines(ctx, text, maxWidth, maxLines) {
+      const chars = Array.from(text || "");
+      const lines = [];
+      let line = "";
+      for (let i = 0; i < chars.length; i++) {
+        const test = line + chars[i];
+        if (ctx.measureText(test).width > maxWidth && line) {
+          lines.push(line);
+          line = chars[i];
+          if (lines.length === maxLines - 1) {
+            let rest = line + chars.slice(i + 1).join("");
+            while (ctx.measureText(rest + "…").width > maxWidth && rest.length > 1) {
+              rest = rest.slice(0, -1);
+            }
+            lines.push(rest + (ctx.measureText(line + chars.slice(i + 1).join("")).width > maxWidth ? "…" : ""));
+            return lines;
+          }
+        } else {
+          line = test;
+        }
+      }
+      if (line) lines.push(line);
+      return lines;
     }
 
-    // 大屏投屏模式切换
+    function drawIpCard() {
+      const W = 1080, H = 1620;
+      const isDark = cardSkin === "dark";
+      const nameVal = (inpName.value || "未填写称呼 · 实体老板").trim();
+      const habitVal = (inpHabit.value || "坚持多年的一个靠谱小习惯").trim();
+      const lossVal = (inpLoss.value || "吃过一次最实在、绝不坑人的亏").trim();
+      const truthVal = (inpTruth.value || "不装成功，说一句今年最真实的话").trim();
+
+      // 背景
+      if (isDark) {
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, "#111114");
+        bg.addColorStop(0.55, "#08090c");
+        bg.addColorStop(1, "#121722");
+        ctx.fillStyle = bg;
+      } else {
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, "#ffffff");
+        bg.addColorStop(1, "#f2f3f7");
+        ctx.fillStyle = bg;
+      }
+      ctx.fillRect(0, 0, W, H);
+
+      // 微妙环境光
+      const glow = ctx.createRadialGradient(W * 0.82, H * 0.1, 20, W * 0.82, H * 0.1, 520);
+      glow.addColorStop(0, isDark ? "rgba(0, 113, 227, 0.24)" : "rgba(0, 113, 227, 0.09)");
+      glow.addColorStop(1, "transparent");
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, W, H);
+
+      // 顶部品牌标
+      ctx.fillStyle = isDark ? "#4da6ff" : "#0071e3";
+      ctx.font = "600 26px -apple-system, 'PingFang SC', sans-serif";
+      ctx.fillText("大小王课程现场 · 专属苹果风 IP 人设卡", 76, 108);
+
+      // 外框分割线
+      ctx.strokeStyle = isDark ? "rgba(255,255,255,0.12)" : "rgba(0,0,0,0.08)";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(76, 142);
+      ctx.lineTo(W - 76, 142);
+      ctx.stroke();
+
+      // 人物主标题
+      ctx.fillStyle = isDark ? "#ffffff" : "#1d1d1f";
+      ctx.font = "700 62px -apple-system, 'PingFang SC', sans-serif";
+      const nameLines = wrapLines(ctx, nameVal, W - 152, 2);
+      let curY = 236;
+      nameLines.forEach(l => {
+        ctx.fillText(l, 76, curY);
+        curY += 78;
+      });
+
+      // 副定位语
+      ctx.fillStyle = isDark ? "#98989d" : "#6e6e73";
+      ctx.font = "500 30px -apple-system, 'PingFang SC', sans-serif";
+      ctx.fillText("真实缺点 × 极致优点 = 不可复制的信任资产", 76, curY + 12);
+      curY += 74;
+
+      // 三张核心标签卡
+      const blocks = [
+        { k: "01 · 自律符号（让人一眼喜欢你）", v: habitVal, color: isDark ? "#64b5ff" : "#0071e3" },
+        { k: "02 · 实在铁证（让人彻底放心你）", v: lossVal, color: isDark ? "#6ce5b1" : "#1c7c54" },
+        { k: "03 · 年度大实话（全网共鸣钩子）", v: "“" + truthVal + "”", color: isDark ? "#ff9f0a" : "#b65400" }
+      ];
+
+      blocks.forEach(b => {
+        roundRect(ctx, 76, curY, W - 152, 186, 30);
+        ctx.fillStyle = isDark ? "rgba(255,255,255,0.055)" : "#ffffff";
+        ctx.fill();
+        ctx.strokeStyle = isDark ? "rgba(255,255,255,0.1)" : "rgba(0,0,0,0.07)";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = b.color;
+        ctx.font = "600 26px -apple-system, 'PingFang SC', sans-serif";
+        ctx.fillText(b.k, 112, curY + 54);
+
+        ctx.fillStyle = isDark ? "#f5f5f7" : "#1d1d1f";
+        ctx.font = "600 34px -apple-system, 'PingFang SC', sans-serif";
+        const vLines = wrapLines(ctx, b.v, W - 224, 2);
+        vLines.forEach((vl, vi) => {
+          ctx.fillText(vl, 112, curY + 108 + vi * 46);
+        });
+        curY += 210;
+      });
+
+      // 自动生成 3 条专属爆款黄金 3 秒开头
+      curY += 16;
+      roundRect(ctx, 76, curY, W - 152, 412, 32);
+      ctx.fillStyle = isDark ? "rgba(0, 113, 227, 0.14)" : "rgba(0, 113, 227, 0.065)";
+      ctx.fill();
+      ctx.strokeStyle = isDark ? "rgba(77, 166, 255, 0.34)" : "rgba(0, 113, 227, 0.2)";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = isDark ? "#8cc8ff" : "#0071e3";
+      ctx.font = "700 28px -apple-system, 'PingFang SC', sans-serif";
+      ctx.fillText("✦ 回去立刻能拍的 3 条专属黄金开头", 112, curY + 58);
+
+      const hooks = [
+        `① 情绪破冰：“说句掏心窝子的大实话：${truthVal}”`,
+        `② 反套路信任：“同行都笑我太实诚，我曾经${lossVal}，所以今天教大家怎么避坑…”`,
+        `③ 极致自律：“认识我的人都知道，我一直${habitVal}——做事和做人一样，拼的是长期。”`
+      ];
+
+      let hY = curY + 114;
+      ctx.fillStyle = isDark ? "#ffffff" : "#1d1d1f";
+      ctx.font = "500 28px -apple-system, 'PingFang SC', sans-serif";
+      hooks.forEach(h => {
+        const hLines = wrapLines(ctx, h, W - 224, 2);
+        hLines.forEach(hl => {
+          ctx.fillText(hl, 112, hY);
+          hY += 40;
+        });
+        hY += 18;
+      });
+
+      // 底部落款
+      ctx.fillStyle = isDark ? "rgba(255,255,255,0.45)" : "rgba(0,0,0,0.42)";
+      ctx.font = "500 24px -apple-system, 'PingFang SC', sans-serif";
+      ctx.fillText("2026-12-29 现场即时拆解共创 · 把自己的「真」放到镜头前被看见", 76, H - 64);
+
+      ipCardImg.src = canvas.toDataURL("image/png");
+    }
+
+    document.querySelectorAll(".skin-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        cardSkin = btn.dataset.skin;
+        document.querySelectorAll(".skin-btn").forEach(b => b.classList.toggle("active", b === btn));
+        drawIpCard();
+      });
+    });
+
+    [inpName, inpHabit, inpLoss, inpTruth].forEach(inp => {
+      inp.addEventListener("input", drawIpCard);
+    });
+
+    document.getElementById("fillExampleBtn").addEventListener("click", () => {
+      inpName.value = "于洪涛 · 霸州卖瓷砖 20 年";
+      inpHabit.value = "每天凌晨4点起床给初恋媳妇做早饭，坚持晨跑5公里";
+      inpLoss.value = "太实诚轻信尾货，被人坑过1万件带黑点的瓷砖";
+      inpTruth.value = "今年确实没挣着钱，但还是咬牙带员工去成都玩了5天";
+      drawIpCard();
+      showToast("已恢复洪涛大哥示例数据");
+    });
+
+    document.getElementById("genCardBtn").addEventListener("click", () => {
+      drawIpCard();
+      showToast("已刷新高清名片！微信端可直接长按图片保存");
+    });
+
+    document.getElementById("downloadCardBtn").addEventListener("click", () => {
+      drawIpCard();
+      const a = document.createElement("a");
+      a.href = canvas.toDataURL("image/png");
+      a.download = "我的苹果风IP人设卡.png";
+      a.click();
+      showToast("已开始下载高清 PNG 名片");
+    });
+
+    drawIpCard();
+
+    /* ======================================================
+       升级五：一键全屏二维码弹窗 + 大屏投屏 + 数字平滑计数
+       ====================================================== */
+    const qrModal = document.getElementById("qrModal");
+    const openQr = () => qrModal.classList.add("open");
+    const closeQr = () => qrModal.classList.remove("open");
+
+    document.getElementById("qrBtn").addEventListener("click", openQr);
+    document.getElementById("qrClose").addEventListener("click", closeQr);
+    qrModal.addEventListener("click", (e) => {
+      if (e.target === qrModal) closeQr();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && qrModal.classList.contains("open")) closeQr();
+    });
+    document.getElementById("copyUrlBtn").addEventListener("click", () => {
+      copyText(LIVE_URL, "已复制微信分享链接");
+    });
+
     const stageToggle = document.getElementById("stageToggle");
     stageToggle.addEventListener("click", () => {
       const active = document.body.classList.toggle("stage-mode");
@@ -2011,23 +3520,40 @@
       showToast(active ? "已切换为大屏投屏模式（字号放大）" : "已恢复标准浏览模式");
     });
 
-    // 滚动高亮当前导航项
-    const navAnchors = Array.from(document.querySelectorAll(".nav-links a"));
-    const observedSections = navAnchors
-      .map(a => document.querySelector(a.getAttribute("href")))
-      .filter(Boolean);
+    // 首屏核心数字滚动平滑递增
+    const countEls = document.querySelectorAll("[data-count]");
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = parseInt(el.dataset.count, 10);
+        const suffix = el.dataset.suffix || "";
+        const start = performance.now();
+        const dur = 900;
+        function tick(now) {
+          const p = Math.min(1, (now - start) / dur);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.max(1, Math.round(target * eased)) + suffix;
+          if (p < 1) requestAnimationFrame(tick);
+          else el.textContent = target + suffix;
+        }
+        requestAnimationFrame(tick);
+        countObserver.unobserve(el);
+      });
+    }, { threshold: 0.4 });
+    countEls.forEach(el => countObserver.observe(el));
 
-    const observer = new IntersectionObserver((entries) => {
+    // 滚动高亮当前导航
+    const navAnchors = Array.from(document.querySelectorAll(".nav-links a"));
+    const observedSections = navAnchors.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    const navObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          navAnchors.forEach(a => {
-            a.classList.toggle("active", a.getAttribute("href") === `#${entry.target.id}`);
-          });
+          navAnchors.forEach(a => a.classList.toggle("active", a.getAttribute("href") === `#${entry.target.id}`));
         }
       });
     }, { rootMargin: "-25% 0px -65% 0px" });
-
-    observedSections.forEach(sec => observer.observe(sec));
+    observedSections.forEach(sec => navObserver.observe(sec));
   </script>
 </body>
 </html>
